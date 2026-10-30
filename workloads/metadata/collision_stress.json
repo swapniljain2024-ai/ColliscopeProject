@@ -1,0 +1,161 @@
+{
+ "kind": "synthetic",
+ "description": "Declaration-heavy flat workload: many live symbols for high-load runs",
+ "generator": "workloads/generators/synthetic.py::generate",
+ "config": {
+  "n_ops": 50000,
+  "n_identifiers": 80000,
+  "distribution": "uniform",
+  "zipf_s": 1.1,
+  "nested": false,
+  "max_depth": 8,
+  "p_scope": 0.1,
+  "lookup_ratio": 0.2,
+  "shadow_prob": 0.0,
+  "miss_rate": 0.05,
+  "seed": 17
+ },
+ "seed": 17,
+ "requested_mix": {
+  "lookup_ratio_among_non_scope_ops": 0.2,
+  "p_scope": 0.0
+ },
+ "limitations": [
+  "Identifiers and scope structure are random; they do not come from real programs.",
+  "The generated operation mix can differ from the requested mix (see profile.proportions): a lookup needs a visible name and a declaration needs a name not yet declared in the scope."
+ ],
+ "name": "collision_stress",
+ "trace_path": "workloads/traces/collision_stress.trace",
+ "sha256": "5cd365e2d455a69b048c3c9082787dd6168c853938b3f6a86af1094035af0343",
+ "bytes": 1026717,
+ "profile": {
+  "operations": 50000,
+  "counts": {
+   "DECLARE": 40129,
+   "LOOKUP": 9871,
+   "ENTER_SCOPE": 0,
+   "EXIT_SCOPE": 0
+  },
+  "proportions": {
+   "DECLARE": 0.80258,
+   "LOOKUP": 0.19742,
+   "ENTER_SCOPE": 0.0,
+   "EXIT_SCOPE": 0.0
+  },
+  "distinct_identifiers": 40339,
+  "scopes_opened": 0,
+  "max_depth": 1,
+  "peak_live_symbols": 40129,
+  "shadowing_declarations": 0,
+  "names_declared_in_multiple_scopes": 0,
+  "max_scopes_for_one_name": 1,
+  "top_identifiers": [
+   [
+    "data_3112",
+    7
+   ],
+   [
+    "next_125",
+    7
+   ],
+   [
+    "count_680",
+    6
+   ],
+   [
+    "flags_2393",
+    6
+   ],
+   [
+    "flags_600",
+    6
+   ],
+   [
+    "flags_924",
+    6
+   ],
+   [
+    "name_1712",
+    6
+   ],
+   [
+    "node_378",
+    6
+   ],
+   [
+    "state_3263",
+    6
+   ],
+   [
+    "tmp_133",
+    6
+   ],
+   [
+    "value_2108",
+    6
+   ],
+   [
+    "buf_1811",
+    5
+   ],
+   [
+    "buf_1874",
+    5
+   ],
+   [
+    "count_1016",
+    5
+   ],
+   [
+    "count_137",
+    5
+   ],
+   [
+    "ctx_1564",
+    5
+   ],
+   [
+    "data_1869",
+    5
+   ],
+   [
+    "data_2352",
+    5
+   ],
+   [
+    "data_2935",
+    5
+   ],
+   [
+    "data_534",
+    5
+   ],
+   [
+    "data_63",
+    5
+   ],
+   [
+    "flags_1432",
+    5
+   ],
+   [
+    "flags_26",
+    5
+   ],
+   [
+    "flags_3384",
+    5
+   ],
+   [
+    "flags_3658",
+    5
+   ]
+  ]
+ },
+ "validation": {
+  "reparsed_operation_count_matches": true,
+  "scope_enter_exit_balanced": true,
+  "status": "valid"
+ },
+ "generated_utc": "2026-10-30T12:54:37Z"
+}

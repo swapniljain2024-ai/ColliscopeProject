@@ -1,0 +1,161 @@
+{
+ "kind": "synthetic",
+ "description": "Small identifier pool reused across nested scopes (70% of nested declarations shadow)",
+ "generator": "workloads/generators/synthetic.py::generate",
+ "config": {
+  "n_ops": 50000,
+  "n_identifiers": 400,
+  "distribution": "zipf",
+  "zipf_s": 1.0,
+  "nested": true,
+  "max_depth": 8,
+  "p_scope": 0.12,
+  "lookup_ratio": 0.6,
+  "shadow_prob": 0.7,
+  "miss_rate": 0.05,
+  "seed": 14
+ },
+ "seed": 14,
+ "requested_mix": {
+  "lookup_ratio_among_non_scope_ops": 0.6,
+  "p_scope": 0.12
+ },
+ "limitations": [
+  "Identifiers and scope structure are random; they do not come from real programs.",
+  "The generated operation mix can differ from the requested mix (see profile.proportions): a lookup needs a visible name and a declaration needs a name not yet declared in the scope."
+ ],
+ "name": "shadow_heavy",
+ "trace_path": "workloads/traces/shadow_heavy.trace",
+ "sha256": "235ed685fa5974726eec00dab27283cb1a99f68ce0a32a2534414915d1d8dec6",
+ "bytes": 687505,
+ "profile": {
+  "operations": 50005,
+  "counts": {
+   "DECLARE": 16521,
+   "LOOKUP": 27530,
+   "ENTER_SCOPE": 2977,
+   "EXIT_SCOPE": 2977
+  },
+  "proportions": {
+   "DECLARE": 0.33038696130386963,
+   "LOOKUP": 0.5505449455054494,
+   "ENTER_SCOPE": 0.059534046595340465,
+   "EXIT_SCOPE": 0.059534046595340465
+  },
+  "distinct_identifiers": 400,
+  "scopes_opened": 2977,
+  "max_depth": 8,
+  "peak_live_symbols": 483,
+  "shadowing_declarations": 15600,
+  "names_declared_in_multiple_scopes": 400,
+  "max_scopes_for_one_name": 1396,
+  "top_identifiers": [
+   [
+    "i",
+    5911
+   ],
+   [
+    "n",
+    3280
+   ],
+   [
+    "idx",
+    2333
+   ],
+   [
+    "tmp",
+    1748
+   ],
+   [
+    "buf",
+    1427
+   ],
+   [
+    "len",
+    1230
+   ],
+   [
+    "count",
+    1052
+   ],
+   [
+    "node",
+    886
+   ],
+   [
+    "ptr",
+    767
+   ],
+   [
+    "value",
+    740
+   ],
+   [
+    "ctx",
+    646
+   ],
+   [
+    "result",
+    640
+   ],
+   [
+    "state",
+    590
+   ],
+   [
+    "size",
+    504
+   ],
+   [
+    "item",
+    499
+   ],
+   [
+    "offset",
+    480
+   ],
+   [
+    "flags",
+    417
+   ],
+   [
+    "next",
+    406
+   ],
+   [
+    "name",
+    404
+   ],
+   [
+    "i_1",
+    347
+   ],
+   [
+    "data",
+    327
+   ],
+   [
+    "tmp_1",
+    307
+   ],
+   [
+    "idx_1",
+    297
+   ],
+   [
+    "buf_1",
+    296
+   ],
+   [
+    "n_1",
+    289
+   ]
+  ]
+ },
+ "validation": {
+  "reparsed_operation_count_matches": true,
+  "scope_enter_exit_balanced": true,
+  "status": "valid"
+ },
+ "generated_utc": "2026-10-30T12:54:36Z"
+}

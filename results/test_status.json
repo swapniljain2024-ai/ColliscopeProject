@@ -1,0 +1,21 @@
+{
+ "timestamp_utc": "2026-10-30T13:56:42Z",
+ "python": "3.13.0",
+ "suites": {
+  "C++ unit tests (Windows MinGW build)": {
+   "ok": true,
+   "checks": 414,
+   "failed": 0,
+   "command": "./build/colliscope_tests.exe",
+   "summary": "414 checks, 0 failed"
+  },
+  "Python tests (pytest)": {
+   "ok": true,
+   "passed": 124,
+   "failed": 0,
+   "skipped": 0,
+   "command": "python -m pytest tests/python -q",
+   "summary": "124 passed in 22.48s"
+  }
+ }
+}

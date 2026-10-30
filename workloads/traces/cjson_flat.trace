@@ -1,0 +1,3691 @@
+DECLARE cJSON typedef 123
+DECLARE cJSON_Hooks typedef 130
+DECLARE cJSON_bool typedef 132
+DECLARE cJSON_Version function 141
+DECLARE cJSON_InitHooks function 144
+DECLARE cJSON_Parse function 148
+DECLARE cJSON_ParseWithLength function 149
+DECLARE cJSON_ParseWithOpts function 152
+DECLARE cJSON_ParseWithLengthOpts function 153
+DECLARE cJSON_Print function 156
+DECLARE cJSON_PrintUnformatted function 158
+DECLARE cJSON_PrintBuffered function 160
+DECLARE cJSON_PrintPreallocated function 163
+DECLARE cJSON_Delete function 165
+DECLARE cJSON_GetArraySize function 168
+DECLARE cJSON_GetArrayItem function 170
+DECLARE cJSON_GetObjectItem function 172
+DECLARE cJSON_GetObjectItemCaseSensitive function 173
+DECLARE cJSON_HasObjectItem function 174
+DECLARE cJSON_GetErrorPtr function 176
+DECLARE cJSON_GetStringValue function 179
+DECLARE cJSON_GetNumberValue function 180
+DECLARE cJSON_IsInvalid function 183
+DECLARE cJSON_IsFalse function 184
+DECLARE cJSON_IsTrue function 185
+DECLARE cJSON_IsBool function 186
+DECLARE cJSON_IsNull function 187
+DECLARE cJSON_IsNumber function 188
+DECLARE cJSON_IsString function 189
+DECLARE cJSON_IsArray function 190
+DECLARE cJSON_IsObject function 191
+DECLARE cJSON_IsRaw function 192
+DECLARE cJSON_CreateNull function 195
+DECLARE cJSON_CreateTrue function 196
+DECLARE cJSON_CreateFalse function 197
+DECLARE cJSON_CreateBool function 198
+DECLARE cJSON_CreateNumber function 199
+DECLARE cJSON_CreateString function 200
+DECLARE cJSON_CreateRaw function 202
+DECLARE cJSON_CreateArray function 203
+DECLARE cJSON_CreateObject function 204
+DECLARE cJSON_CreateStringReference function 208
+DECLARE cJSON_CreateObjectReference function 211
+DECLARE cJSON_CreateArrayReference function 212
+DECLARE cJSON_CreateIntArray function 216
+DECLARE cJSON_CreateFloatArray function 217
+DECLARE cJSON_CreateDoubleArray function 218
+DECLARE cJSON_CreateStringArray function 219
+DECLARE cJSON_AddItemToArray function 222
+DECLARE cJSON_AddItemToObject function 223
+DECLARE cJSON_AddItemToObjectCS function 227
+DECLARE cJSON_AddItemReferenceToArray function 229
+DECLARE cJSON_AddItemReferenceToObject function 230
+DECLARE cJSON_DetachItemViaPointer function 233
+DECLARE cJSON_DetachItemFromArray function 234
+DECLARE cJSON_DeleteItemFromArray function 235
+DECLARE cJSON_DetachItemFromObject function 236
+DECLARE cJSON_DetachItemFromObjectCaseSensitive function 237
+DECLARE cJSON_DeleteItemFromObject function 238
+DECLARE cJSON_DeleteItemFromObjectCaseSensitive function 239
+DECLARE cJSON_InsertItemInArray function 242
+DECLARE cJSON_ReplaceItemViaPointer function 243
+DECLARE cJSON_ReplaceItemInArray function 244
+DECLARE cJSON_ReplaceItemInObject function 245
+DECLARE cJSON_ReplaceItemInObjectCaseSensitive function 246
+DECLARE cJSON_Duplicate function 249
+DECLARE cJSON_Compare function 255
+DECLARE cJSON_Minify function 260
+DECLARE cJSON_AddNullToObject function 264
+DECLARE cJSON_AddTrueToObject function 265
+DECLARE cJSON_AddFalseToObject function 266
+DECLARE cJSON_AddBoolToObject function 267
+DECLARE cJSON_AddNumberToObject function 268
+DECLARE cJSON_AddStringToObject function 269
+DECLARE cJSON_AddRawToObject function 270
+DECLARE cJSON_AddObjectToObject function 271
+DECLARE cJSON_AddArrayToObject function 272
+DECLARE cJSON_SetNumberHelper function 277
+DECLARE cJSON_SetValuestring function 280
+DECLARE cJSON_malloc function 293
+DECLARE cJSON_free function 294
+DECLARE error typedef 91
+DECLARE global_error error 92
+DECLARE cJSON_GetErrorPtr function 94
+LOOKUP global_error 96
+LOOKUP global_error 96
+DECLARE cJSON_GetStringValue function 99
+DECLARE item cJSON* 99
+LOOKUP cJSON_IsString 101
+LOOKUP item 101
+LOOKUP item 106
+DECLARE cJSON_GetNumberValue function 109
+DECLARE item cJSON* 109
+LOOKUP cJSON_IsNumber 111
+LOOKUP item 111
+LOOKUP item 116
+DECLARE cJSON_Version function 124
+DECLARE version char[] 126
+LOOKUP sprintf 127
+LOOKUP version 127
+LOOKUP version 129
+DECLARE case_insensitive_strcmp function 133
+DECLARE string1 unsigned_char* 133
+DECLARE string2 unsigned_char* 133
+LOOKUP string1 135
+LOOKUP string2 135
+LOOKUP string1 140
+LOOKUP string2 140
+LOOKUP tolower 145
+LOOKUP string1 145
+LOOKUP tolower 145
+LOOKUP string2 145
+LOOKUP string1 145
+LOOKUP string2 145
+LOOKUP string1 147
+LOOKUP tolower 153
+LOOKUP string1 153
+LOOKUP tolower 153
+LOOKUP string2 153
+DECLARE internal_hooks typedef 161
+DECLARE global_hooks internal_hooks 186
+LOOKUP malloc 186
+LOOKUP free 186
+LOOKUP realloc 186
+DECLARE cJSON_strdup function 188
+DECLARE string unsigned_char* 188
+DECLARE hooks internal_hooks* 188
+DECLARE length size_t 190
+DECLARE copy unsigned_char* 191
+LOOKUP string 193
+LOOKUP length 198
+LOOKUP strlen 198
+LOOKUP string 198
+LOOKUP copy 199
+LOOKUP hooks 199
+LOOKUP length 199
+LOOKUP copy 200
+LOOKUP memcpy 204
+LOOKUP copy 204
+LOOKUP string 204
+LOOKUP length 204
+LOOKUP copy 206
+DECLARE cJSON_InitHooks function 209
+DECLARE hooks cJSON_Hooks* 209
+LOOKUP hooks 211
+LOOKUP global_hooks 214
+LOOKUP malloc 214
+LOOKUP global_hooks 215
+LOOKUP free 215
+LOOKUP global_hooks 216
+LOOKUP realloc 216
+LOOKUP global_hooks 220
+LOOKUP malloc 220
+LOOKUP hooks 221
+LOOKUP global_hooks 223
+LOOKUP hooks 223
+LOOKUP global_hooks 226
+LOOKUP free 226
+LOOKUP hooks 227
+LOOKUP global_hooks 229
+LOOKUP hooks 229
+LOOKUP global_hooks 233
+LOOKUP global_hooks 234
+LOOKUP malloc 234
+LOOKUP global_hooks 234
+LOOKUP free 234
+LOOKUP global_hooks 236
+LOOKUP realloc 236
+DECLARE cJSON_New_Item function 241
+DECLARE hooks internal_hooks* 241
+DECLARE node cJSON* 243
+LOOKUP hooks 243
+LOOKUP node 244
+LOOKUP memset 246
+LOOKUP node 246
+LOOKUP node 249
+DECLARE cJSON_Delete function 253
+DECLARE item cJSON* 253
+DECLARE next cJSON* 255
+LOOKUP item 256
+LOOKUP next 258
+LOOKUP item 258
+LOOKUP item 259
+LOOKUP item 259
+LOOKUP cJSON_Delete 261
+LOOKUP item 261
+LOOKUP item 263
+LOOKUP item 263
+LOOKUP global_hooks 265
+LOOKUP item 265
+LOOKUP item 266
+LOOKUP item 268
+LOOKUP item 268
+LOOKUP global_hooks 270
+LOOKUP item 270
+LOOKUP item 271
+LOOKUP global_hooks 273
+LOOKUP item 273
+LOOKUP item 274
+LOOKUP next 274
+DECLARE get_decimal_point function 279
+DECLARE parse_buffer typedef 296
+DECLARE parse_number function 307
+DECLARE item cJSON* 307
+DECLARE input_buffer parse_buffer* 307
+DECLARE number double 309
+DECLARE after_end unsigned_char* 310
+DECLARE number_c_string unsigned_char[] 311
+DECLARE decimal_point unsigned_char 312
+LOOKUP get_decimal_point 312
+DECLARE i size_t 313
+LOOKUP input_buffer 315
+LOOKUP input_buffer 315
+LOOKUP i 323
+LOOKUP i 323
+LOOKUP number_c_string 323
+LOOKUP input_buffer 323
+LOOKUP input_buffer 323
+LOOKUP i 323
+LOOKUP input_buffer 323
+LOOKUP i 323
+LOOKUP input_buffer 325
+LOOKUP input_buffer 325
+LOOKUP i 325
+LOOKUP number_c_string 341
+LOOKUP i 341
+LOOKUP input_buffer 341
+LOOKUP input_buffer 341
+LOOKUP i 341
+LOOKUP number_c_string 345
+LOOKUP i 345
+LOOKUP decimal_point 345
+LOOKUP number_c_string 353
+LOOKUP i 353
+LOOKUP number 355
+LOOKUP strtod 355
+LOOKUP number_c_string 355
+LOOKUP after_end 355
+LOOKUP number_c_string 356
+LOOKUP after_end 356
+LOOKUP item 361
+LOOKUP number 361
+LOOKUP number 364
+LOOKUP item 366
+LOOKUP number 368
+LOOKUP item 370
+LOOKUP item 374
+LOOKUP number 374
+LOOKUP item 377
+LOOKUP input_buffer 379
+LOOKUP after_end 379
+LOOKUP number_c_string 379
+DECLARE cJSON_SetNumberHelper function 384
+DECLARE object cJSON* 384
+DECLARE number double 384
+LOOKUP number 386
+LOOKUP object 388
+LOOKUP number 390
+LOOKUP object 392
+LOOKUP object 396
+LOOKUP number 396
+LOOKUP object 399
+LOOKUP number 399
+DECLARE cJSON_SetValuestring function 403
+DECLARE object cJSON* 403
+DECLARE valuestring char* 403
+DECLARE copy char* 405
+LOOKUP object 407
+LOOKUP object 407
+LOOKUP object 407
+LOOKUP object 412
+LOOKUP valuestring 412
+LOOKUP strlen 416
+LOOKUP valuestring 416
+LOOKUP strlen 416
+LOOKUP object 416
+LOOKUP strcpy 418
+LOOKUP object 418
+LOOKUP valuestring 418
+LOOKUP object 419
+LOOKUP copy 421
+LOOKUP cJSON_strdup 421
+LOOKUP valuestring 421
+LOOKUP global_hooks 421
+LOOKUP copy 422
+LOOKUP object 426
+LOOKUP cJSON_free 428
+LOOKUP object 428
+LOOKUP object 430
+LOOKUP copy 430
+LOOKUP copy 432
+DECLARE printbuffer typedef 444
+DECLARE ensure function 447
+DECLARE p printbuffer* 447
+DECLARE needed size_t 447
+DECLARE newbuffer unsigned_char* 449
+DECLARE newsize size_t 450
+LOOKUP p 452
+LOOKUP p 452
+LOOKUP p 457
+LOOKUP p 457
+LOOKUP p 457
+LOOKUP needed 463
+LOOKUP needed 469
+LOOKUP p 469
+LOOKUP needed 470
+LOOKUP p 470
+LOOKUP p 472
+LOOKUP p 472
+LOOKUP p 475
+LOOKUP needed 480
+LOOKUP needed 483
+LOOKUP newsize 485
+LOOKUP newsize 494
+LOOKUP needed 494
+LOOKUP p 497
+LOOKUP newbuffer 500
+LOOKUP p 500
+LOOKUP p 500
+LOOKUP newsize 500
+LOOKUP newbuffer 501
+LOOKUP p 503
+LOOKUP p 503
+LOOKUP p 504
+LOOKUP p 505
+LOOKUP newbuffer 513
+LOOKUP p 513
+LOOKUP newsize 513
+LOOKUP newbuffer 514
+LOOKUP p 516
+LOOKUP p 516
+LOOKUP p 517
+LOOKUP p 518
+LOOKUP memcpy 523
+LOOKUP newbuffer 523
+LOOKUP p 523
+LOOKUP p 523
+LOOKUP p 524
+LOOKUP p 524
+LOOKUP p 526
+LOOKUP newsize 526
+LOOKUP p 527
+LOOKUP newbuffer 527
+LOOKUP newbuffer 529
+LOOKUP p 529
+DECLARE update_offset function 533
+DECLARE buffer printbuffer* 533
+DECLARE buffer_pointer unsigned_char* 535
+LOOKUP buffer 536
+LOOKUP buffer 536
+LOOKUP buffer_pointer 540
+LOOKUP buffer 540
+LOOKUP buffer 540
+LOOKUP buffer 542
+LOOKUP strlen 542
+LOOKUP buffer_pointer 542
+DECLARE compare_double function 546
+DECLARE a double 546
+DECLARE b double 546
+DECLARE maxVal double 548
+LOOKUP fabs 548
+LOOKUP a 548
+LOOKUP fabs 548
+LOOKUP b 548
+LOOKUP fabs 548
+LOOKUP a 548
+LOOKUP fabs 548
+LOOKUP b 548
+LOOKUP fabs 549
+LOOKUP a 549
+LOOKUP b 549
+LOOKUP maxVal 549
+LOOKUP DBL_EPSILON 549
+DECLARE print_number function 553
+DECLARE item cJSON* 553
+DECLARE output_buffer printbuffer* 553
+DECLARE output_pointer unsigned_char* 555
+DECLARE d double 556
+LOOKUP item 556
+DECLARE length int 557
+DECLARE i size_t 558
+DECLARE number_buffer unsigned_char[] 559
+DECLARE decimal_point unsigned_char 560
+LOOKUP get_decimal_point 560
+DECLARE test double 561
+LOOKUP output_buffer 563
+LOOKUP d 569
+LOOKUP d 569
+LOOKUP d 569
+LOOKUP d 569
+LOOKUP d 569
+LOOKUP d 569
+LOOKUP d 569
+LOOKUP d 569
+LOOKUP length 571
+LOOKUP sprintf 571
+LOOKUP number_buffer 571
+LOOKUP d 573
+LOOKUP item 573
+LOOKUP length 575
+LOOKUP sprintf 575
+LOOKUP number_buffer 575
+LOOKUP item 575
+LOOKUP length 580
+LOOKUP sprintf 580
+LOOKUP number_buffer 580
+LOOKUP d 580
+LOOKUP sscanf 583
+LOOKUP number_buffer 583
+LOOKUP test 583
+LOOKUP compare_double 583
+LOOKUP test 583
+LOOKUP d 583
+LOOKUP length 586
+LOOKUP sprintf 586
+LOOKUP number_buffer 586
+LOOKUP d 586
+LOOKUP length 591
+LOOKUP length 591
+LOOKUP number_buffer 591
+LOOKUP output_pointer 597
+LOOKUP ensure 597
+LOOKUP output_buffer 597
+LOOKUP length 597
+LOOKUP output_pointer 598
+LOOKUP i 605
+LOOKUP i 605
+LOOKUP length 605
+LOOKUP i 605
+LOOKUP number_buffer 607
+LOOKUP i 607
+LOOKUP decimal_point 607
+LOOKUP output_pointer 609
+LOOKUP i 609
+LOOKUP output_pointer 613
+LOOKUP i 613
+LOOKUP number_buffer 613
+LOOKUP i 613
+LOOKUP output_pointer 615
+LOOKUP i 615
+LOOKUP output_buffer 617
+LOOKUP length 617
+DECLARE parse_hex4 function 623
+DECLARE input unsigned_char* 623
+DECLARE h unsigned_int 625
+DECLARE i size_t 626
+LOOKUP i 628
+LOOKUP i 628
+LOOKUP i 628
+LOOKUP input 631
+LOOKUP i 631
+LOOKUP input 631
+LOOKUP i 631
+LOOKUP h 633
+LOOKUP input 633
+LOOKUP i 633
+LOOKUP input 635
+LOOKUP i 635
+LOOKUP input 635
+LOOKUP i 635
+LOOKUP h 637
+LOOKUP input 637
+LOOKUP i 637
+LOOKUP input 639
+LOOKUP i 639
+LOOKUP input 639
+LOOKUP i 639
+LOOKUP h 641
+LOOKUP input 641
+LOOKUP i 641
+LOOKUP i 648
+LOOKUP h 651
+LOOKUP h 651
+LOOKUP h 655
+DECLARE utf16_literal_to_utf8 function 660
+DECLARE input_pointer unsigned_char* 660
+DECLARE input_end unsigned_char* 660
+DECLARE output_pointer unsigned_char** 660
+DECLARE codepoint long_unsigned_int 662
+DECLARE first_code unsigned_int 663
+DECLARE first_sequence unsigned_char* 664
+LOOKUP input_pointer 664
+DECLARE utf8_length unsigned_char 665
+DECLARE utf8_position unsigned_char 666
+DECLARE sequence_length unsigned_char 667
+DECLARE first_byte_mark unsigned_char 668
+LOOKUP input_end 670
+LOOKUP first_sequence 670
+LOOKUP first_code 677
+LOOKUP parse_hex4 677
+LOOKUP first_sequence 677
+LOOKUP first_code 680
+LOOKUP first_code 680
+LOOKUP first_code 686
+LOOKUP first_code 686
+DECLARE second_sequence unsigned_char* 688
+LOOKUP first_sequence 688
+DECLARE second_code unsigned_int 689
+LOOKUP sequence_length 690
+LOOKUP input_end 692
+LOOKUP second_sequence 692
+LOOKUP second_sequence 698
+LOOKUP second_sequence 698
+LOOKUP second_code 705
+LOOKUP parse_hex4 705
+LOOKUP second_sequence 705
+LOOKUP second_code 707
+LOOKUP second_code 707
+LOOKUP codepoint 715
+LOOKUP first_code 715
+LOOKUP second_code 715
+LOOKUP sequence_length 719
+LOOKUP codepoint 720
+LOOKUP first_code 720
+LOOKUP codepoint 726
+LOOKUP utf8_length 729
+LOOKUP codepoint 731
+LOOKUP utf8_length 734
+LOOKUP first_byte_mark 735
+LOOKUP codepoint 737
+LOOKUP utf8_length 740
+LOOKUP first_byte_mark 741
+LOOKUP codepoint 743
+LOOKUP utf8_length 746
+LOOKUP first_byte_mark 747
+LOOKUP utf8_position 756
+LOOKUP utf8_length 756
+LOOKUP utf8_position 756
+LOOKUP utf8_position 756
+LOOKUP output_pointer 759
+LOOKUP utf8_position 759
+LOOKUP codepoint 759
+LOOKUP codepoint 760
+LOOKUP utf8_length 763
+LOOKUP output_pointer 765
+LOOKUP codepoint 765
+LOOKUP first_byte_mark 765
+LOOKUP output_pointer 769
+LOOKUP codepoint 769
+LOOKUP output_pointer 772
+LOOKUP utf8_length 772
+LOOKUP sequence_length 774
+DECLARE parse_string function 781
+DECLARE item cJSON* 781
+DECLARE input_buffer parse_buffer* 781
+DECLARE input_pointer unsigned_char* 783
+LOOKUP input_buffer 783
+LOOKUP input_buffer 783
+DECLARE input_end unsigned_char* 784
+LOOKUP input_buffer 784
+LOOKUP input_buffer 784
+DECLARE output_pointer unsigned_char* 785
+DECLARE output unsigned_char* 786
+LOOKUP input_buffer 789
+LOOKUP input_buffer 789
+DECLARE allocation_length size_t 796
+DECLARE skipped_bytes size_t 797
+LOOKUP input_end 798
+LOOKUP input_buffer 798
+LOOKUP input_buffer 798
+LOOKUP input_end 798
+LOOKUP input_end 801
+LOOKUP input_end 803
+LOOKUP input_buffer 803
+LOOKUP input_buffer 803
+LOOKUP skipped_bytes 808
+LOOKUP input_end 809
+LOOKUP input_end 811
+LOOKUP input_end 813
+LOOKUP input_buffer 813
+LOOKUP input_buffer 813
+LOOKUP input_end 813
+LOOKUP allocation_length 819
+LOOKUP input_end 819
+LOOKUP input_buffer 819
+LOOKUP input_buffer 819
+LOOKUP skipped_bytes 819
+LOOKUP output 820
+LOOKUP input_buffer 820
+LOOKUP allocation_length 820
+LOOKUP output 821
+LOOKUP output_pointer 827
+LOOKUP output 827
+LOOKUP input_pointer 829
+LOOKUP input_end 829
+LOOKUP input_pointer 831
+LOOKUP output_pointer 833
+LOOKUP input_pointer 833
+DECLARE sequence_length unsigned_char 838
+LOOKUP input_end 839
+LOOKUP input_pointer 839
+LOOKUP input_pointer 844
+LOOKUP output_pointer 847
+LOOKUP output_pointer 850
+LOOKUP output_pointer 853
+LOOKUP output_pointer 856
+LOOKUP output_pointer 859
+LOOKUP output_pointer 864
+LOOKUP input_pointer 864
+LOOKUP sequence_length 869
+LOOKUP utf16_literal_to_utf8 869
+LOOKUP input_pointer 869
+LOOKUP input_end 869
+LOOKUP output_pointer 869
+LOOKUP sequence_length 870
+LOOKUP input_pointer 880
+LOOKUP sequence_length 880
+LOOKUP output_pointer 885
+LOOKUP item 887
+LOOKUP item 888
+LOOKUP output 888
+LOOKUP input_buffer 890
+LOOKUP input_end 890
+LOOKUP input_buffer 890
+LOOKUP input_buffer 891
+LOOKUP output 896
+LOOKUP input_buffer 898
+LOOKUP output 898
+LOOKUP output 899
+LOOKUP input_pointer 902
+LOOKUP input_buffer 904
+LOOKUP input_pointer 904
+LOOKUP input_buffer 904
+DECLARE print_string_ptr function 911
+DECLARE input unsigned_char* 911
+DECLARE output_buffer printbuffer* 911
+DECLARE input_pointer unsigned_char* 913
+DECLARE output unsigned_char* 914
+DECLARE output_pointer unsigned_char* 915
+DECLARE output_length size_t 916
+DECLARE escape_characters size_t 918
+LOOKUP output_buffer 920
+LOOKUP input 926
+LOOKUP output 928
+LOOKUP ensure 928
+LOOKUP output_buffer 928
+LOOKUP output 929
+LOOKUP strcpy 933
+LOOKUP output 933
+LOOKUP input_pointer 939
+LOOKUP input 939
+LOOKUP input_pointer 939
+LOOKUP input_pointer 939
+LOOKUP input_pointer 941
+LOOKUP escape_characters 951
+LOOKUP input_pointer 954
+LOOKUP escape_characters 957
+LOOKUP output_length 962
+LOOKUP input_pointer 962
+LOOKUP input 962
+LOOKUP escape_characters 962
+LOOKUP output 964
+LOOKUP ensure 964
+LOOKUP output_buffer 964
+LOOKUP output_length 964
+LOOKUP output 965
+LOOKUP escape_characters 971
+LOOKUP output 973
+LOOKUP memcpy 974
+LOOKUP output 974
+LOOKUP input 974
+LOOKUP output_length 974
+LOOKUP output 975
+LOOKUP output_length 975
+LOOKUP output 976
+LOOKUP output_length 976
+LOOKUP output 981
+LOOKUP output_pointer 982
+LOOKUP output 982
+LOOKUP input_pointer 984
+LOOKUP input 984
+LOOKUP input_pointer 984
+LOOKUP input_pointer 984
+LOOKUP output_pointer 984
+LOOKUP input_pointer 986
+LOOKUP input_pointer 986
+LOOKUP input_pointer 986
+LOOKUP output_pointer 989
+LOOKUP input_pointer 989
+LOOKUP output_pointer 994
+LOOKUP input_pointer 995
+LOOKUP output_pointer 998
+LOOKUP output_pointer 1001
+LOOKUP output_pointer 1004
+LOOKUP output_pointer 1007
+LOOKUP output_pointer 1010
+LOOKUP output_pointer 1013
+LOOKUP output_pointer 1016
+LOOKUP sprintf 1020
+LOOKUP output_pointer 1020
+LOOKUP input_pointer 1020
+LOOKUP output_pointer 1021
+LOOKUP output 1026
+LOOKUP output_length 1026
+LOOKUP output 1027
+LOOKUP output_length 1027
+DECLARE print_string function 1033
+DECLARE item cJSON* 1033
+DECLARE p printbuffer* 1033
+LOOKUP print_string_ptr 1035
+LOOKUP item 1035
+LOOKUP p 1035
+DECLARE parse_value function 1039
+DECLARE print_value function 1040
+DECLARE parse_array function 1041
+DECLARE print_array function 1042
+DECLARE parse_object function 1043
+DECLARE print_object function 1044
+DECLARE buffer_skip_whitespace function 1047
+DECLARE buffer parse_buffer* 1047
+LOOKUP buffer 1049
+LOOKUP buffer 1049
+LOOKUP buffer 1054
+LOOKUP buffer 1054
+LOOKUP buffer 1054
+LOOKUP buffer 1056
+LOOKUP buffer 1059
+LOOKUP buffer 1059
+LOOKUP buffer 1059
+LOOKUP buffer 1059
+LOOKUP buffer 1059
+LOOKUP buffer 1061
+LOOKUP buffer 1064
+LOOKUP buffer 1064
+LOOKUP buffer 1066
+LOOKUP buffer 1069
+DECLARE skip_utf8_bom function 1073
+DECLARE buffer parse_buffer* 1073
+LOOKUP buffer 1075
+LOOKUP buffer 1075
+LOOKUP buffer 1075
+LOOKUP buffer 1080
+LOOKUP buffer 1080
+LOOKUP buffer 1080
+LOOKUP strncmp 1080
+LOOKUP buffer 1080
+LOOKUP buffer 1080
+LOOKUP buffer 1082
+LOOKUP buffer 1085
+DECLARE cJSON_ParseWithOpts function 1088
+DECLARE value char* 1088
+DECLARE return_parse_end char** 1088
+DECLARE require_null_terminated cJSON_bool 1088
+DECLARE buffer_length size_t 1090
+LOOKUP value 1092
+LOOKUP buffer_length 1098
+LOOKUP strlen 1098
+LOOKUP value 1098
+LOOKUP cJSON_ParseWithLengthOpts 1100
+LOOKUP value 1100
+LOOKUP buffer_length 1100
+LOOKUP return_parse_end 1100
+LOOKUP require_null_terminated 1100
+DECLARE cJSON_ParseWithLengthOpts function 1104
+DECLARE value char* 1104
+DECLARE buffer_length size_t 1104
+DECLARE return_parse_end char** 1104
+DECLARE require_null_terminated cJSON_bool 1104
+DECLARE buffer parse_buffer 1106
+DECLARE item cJSON* 1107
+LOOKUP global_error 1110
+LOOKUP global_error 1111
+LOOKUP value 1113
+LOOKUP buffer_length 1113
+LOOKUP buffer 1118
+LOOKUP value 1118
+LOOKUP buffer 1119
+LOOKUP buffer_length 1119
+LOOKUP buffer 1120
+LOOKUP buffer 1121
+LOOKUP global_hooks 1121
+LOOKUP item 1123
+LOOKUP cJSON_New_Item 1123
+LOOKUP global_hooks 1123
+LOOKUP item 1124
+LOOKUP parse_value 1129
+LOOKUP item 1129
+LOOKUP buffer_skip_whitespace 1129
+LOOKUP skip_utf8_bom 1129
+LOOKUP buffer 1129
+LOOKUP require_null_terminated 1136
+LOOKUP buffer_skip_whitespace 1138
+LOOKUP buffer 1138
+LOOKUP buffer 1139
+LOOKUP buffer 1139
+LOOKUP buffer 1139
+LOOKUP buffer 1139
+LOOKUP return_parse_end 1144
+LOOKUP return_parse_end 1146
+LOOKUP buffer 1146
+LOOKUP buffer 1146
+LOOKUP item 1149
+LOOKUP item 1152
+LOOKUP cJSON_Delete 1154
+LOOKUP item 1154
+LOOKUP value 1157
+DECLARE local_error error 1159
+LOOKUP local_error 1160
+LOOKUP value 1160
+LOOKUP local_error 1161
+LOOKUP buffer 1163
+LOOKUP buffer 1163
+LOOKUP local_error 1165
+LOOKUP buffer 1165
+LOOKUP buffer 1167
+LOOKUP local_error 1169
+LOOKUP buffer 1169
+LOOKUP return_parse_end 1172
+LOOKUP return_parse_end 1174
+LOOKUP local_error 1174
+LOOKUP local_error 1174
+LOOKUP global_error 1177
+LOOKUP local_error 1177
+DECLARE cJSON_Parse function 1184
+DECLARE value char* 1184
+LOOKUP cJSON_ParseWithOpts 1186
+LOOKUP value 1186
+DECLARE cJSON_ParseWithLength function 1189
+DECLARE value char* 1189
+DECLARE buffer_length size_t 1189
+LOOKUP cJSON_ParseWithLengthOpts 1191
+LOOKUP value 1191
+LOOKUP buffer_length 1191
+DECLARE print function 1196
+DECLARE item cJSON* 1196
+DECLARE format cJSON_bool 1196
+DECLARE hooks internal_hooks* 1196
+DECLARE default_buffer_size size_t 1198
+DECLARE buffer printbuffer[] 1199
+DECLARE printed unsigned_char* 1200
+LOOKUP memset 1202
+LOOKUP buffer 1202
+LOOKUP buffer 1202
+LOOKUP buffer 1205
+LOOKUP hooks 1205
+LOOKUP default_buffer_size 1205
+LOOKUP buffer 1206
+LOOKUP default_buffer_size 1206
+LOOKUP buffer 1207
+LOOKUP format 1207
+LOOKUP buffer 1208
+LOOKUP hooks 1208
+LOOKUP buffer 1209
+LOOKUP print_value 1215
+LOOKUP item 1215
+LOOKUP buffer 1215
+LOOKUP update_offset 1219
+LOOKUP buffer 1219
+LOOKUP hooks 1222
+LOOKUP printed 1224
+LOOKUP hooks 1224
+LOOKUP buffer 1224
+LOOKUP buffer 1224
+LOOKUP printed 1225
+LOOKUP buffer 1228
+LOOKUP printed 1232
+LOOKUP hooks 1232
+LOOKUP buffer 1232
+LOOKUP printed 1233
+LOOKUP memcpy 1237
+LOOKUP printed 1237
+LOOKUP buffer 1237
+LOOKUP buffer 1237
+LOOKUP buffer 1237
+LOOKUP buffer 1237
+LOOKUP buffer 1237
+LOOKUP printed 1238
+LOOKUP buffer 1238
+LOOKUP hooks 1241
+LOOKUP buffer 1241
+LOOKUP buffer 1242
+LOOKUP printed 1245
+LOOKUP buffer 1248
+LOOKUP hooks 1250
+LOOKUP buffer 1250
+LOOKUP buffer 1251
+LOOKUP printed 1254
+LOOKUP hooks 1256
+LOOKUP printed 1256
+LOOKUP printed 1257
+DECLARE cJSON_Print function 1264
+DECLARE item cJSON* 1264
+LOOKUP print 1266
+LOOKUP item 1266
+LOOKUP global_hooks 1266
+DECLARE cJSON_PrintUnformatted function 1269
+DECLARE item cJSON* 1269
+LOOKUP print 1271
+LOOKUP item 1271
+LOOKUP global_hooks 1271
+DECLARE cJSON_PrintBuffered function 1274
+DECLARE item cJSON* 1274
+DECLARE prebuffer int 1274
+DECLARE fmt cJSON_bool 1274
+DECLARE p printbuffer 1276
+LOOKUP prebuffer 1278
+LOOKUP p 1283
+LOOKUP global_hooks 1283
+LOOKUP prebuffer 1283
+LOOKUP p 1284
+LOOKUP p 1289
+LOOKUP prebuffer 1289
+LOOKUP p 1290
+LOOKUP p 1291
+LOOKUP p 1292
+LOOKUP fmt 1292
+LOOKUP p 1293
+LOOKUP global_hooks 1293
+LOOKUP print_value 1295
+LOOKUP item 1295
+LOOKUP p 1295
+LOOKUP global_hooks 1297
+LOOKUP p 1297
+LOOKUP p 1298
+LOOKUP p 1302
+DECLARE cJSON_PrintPreallocated function 1305
+DECLARE item cJSON* 1305
+DECLARE buffer char* 1305
+DECLARE length int 1305
+DECLARE format cJSON_bool 1305
+DECLARE p printbuffer 1307
+LOOKUP length 1309
+LOOKUP buffer 1309
+LOOKUP p 1314
+LOOKUP buffer 1314
+LOOKUP p 1315
+LOOKUP length 1315
+LOOKUP p 1316
+LOOKUP p 1317
+LOOKUP p 1318
+LOOKUP format 1318
+LOOKUP p 1319
+LOOKUP global_hooks 1319
+LOOKUP print_value 1321
+LOOKUP item 1321
+LOOKUP p 1321
+DECLARE parse_value function 1325
+DECLARE item cJSON* 1325
+DECLARE input_buffer parse_buffer* 1325
+LOOKUP input_buffer 1327
+LOOKUP input_buffer 1327
+LOOKUP input_buffer 1334
+LOOKUP input_buffer 1334
+LOOKUP input_buffer 1334
+LOOKUP strncmp 1334
+LOOKUP input_buffer 1334
+LOOKUP input_buffer 1334
+LOOKUP item 1336
+LOOKUP input_buffer 1337
+LOOKUP input_buffer 1341
+LOOKUP input_buffer 1341
+LOOKUP input_buffer 1341
+LOOKUP strncmp 1341
+LOOKUP input_buffer 1341
+LOOKUP input_buffer 1341
+LOOKUP item 1343
+LOOKUP input_buffer 1344
+LOOKUP input_buffer 1348
+LOOKUP input_buffer 1348
+LOOKUP input_buffer 1348
+LOOKUP strncmp 1348
+LOOKUP input_buffer 1348
+LOOKUP input_buffer 1348
+LOOKUP item 1350
+LOOKUP item 1351
+LOOKUP input_buffer 1352
+LOOKUP input_buffer 1356
+LOOKUP input_buffer 1356
+LOOKUP input_buffer 1356
+LOOKUP input_buffer 1356
+LOOKUP input_buffer 1356
+LOOKUP parse_string 1358
+LOOKUP item 1358
+LOOKUP input_buffer 1358
+LOOKUP input_buffer 1361
+LOOKUP input_buffer 1361
+LOOKUP input_buffer 1361
+LOOKUP input_buffer 1361
+LOOKUP input_buffer 1361
+LOOKUP input_buffer 1361
+LOOKUP input_buffer 1361
+LOOKUP input_buffer 1361
+LOOKUP input_buffer 1361
+LOOKUP parse_number 1363
+LOOKUP item 1363
+LOOKUP input_buffer 1363
+LOOKUP input_buffer 1366
+LOOKUP input_buffer 1366
+LOOKUP input_buffer 1366
+LOOKUP input_buffer 1366
+LOOKUP input_buffer 1366
+LOOKUP parse_array 1368
+LOOKUP item 1368
+LOOKUP input_buffer 1368
+LOOKUP input_buffer 1371
+LOOKUP input_buffer 1371
+LOOKUP input_buffer 1371
+LOOKUP input_buffer 1371
+LOOKUP input_buffer 1371
+LOOKUP parse_object 1373
+LOOKUP item 1373
+LOOKUP input_buffer 1373
+DECLARE print_value function 1380
+DECLARE item cJSON* 1380
+DECLARE output_buffer printbuffer* 1380
+DECLARE output unsigned_char* 1382
+LOOKUP item 1384
+LOOKUP output_buffer 1384
+LOOKUP item 1389
+LOOKUP output 1392
+LOOKUP ensure 1392
+LOOKUP output_buffer 1392
+LOOKUP output 1393
+LOOKUP strcpy 1397
+LOOKUP output 1397
+LOOKUP output 1401
+LOOKUP ensure 1401
+LOOKUP output_buffer 1401
+LOOKUP output 1402
+LOOKUP strcpy 1406
+LOOKUP output 1406
+LOOKUP output 1410
+LOOKUP ensure 1410
+LOOKUP output_buffer 1410
+LOOKUP output 1411
+LOOKUP strcpy 1415
+LOOKUP output 1415
+LOOKUP print_number 1419
+LOOKUP item 1419
+LOOKUP output_buffer 1419
+DECLARE raw_length size_t 1423
+LOOKUP item 1424
+LOOKUP raw_length 1429
+LOOKUP strlen 1429
+LOOKUP item 1429
+LOOKUP output 1430
+LOOKUP ensure 1430
+LOOKUP output_buffer 1430
+LOOKUP raw_length 1430
+LOOKUP output 1431
+LOOKUP memcpy 1435
+LOOKUP output 1435
+LOOKUP item 1435
+LOOKUP raw_length 1435
+LOOKUP print_string 1440
+LOOKUP item 1440
+LOOKUP output_buffer 1440
+LOOKUP print_array 1443
+LOOKUP item 1443
+LOOKUP output_buffer 1443
+LOOKUP print_object 1446
+LOOKUP item 1446
+LOOKUP output_buffer 1446
+DECLARE parse_array function 1454
+DECLARE item cJSON* 1454
+DECLARE input_buffer parse_buffer* 1454
+DECLARE head cJSON* 1456
+DECLARE current_item cJSON* 1457
+LOOKUP input_buffer 1459
+LOOKUP input_buffer 1463
+LOOKUP input_buffer 1465
+LOOKUP input_buffer 1465
+LOOKUP input_buffer 1471
+LOOKUP buffer_skip_whitespace 1472
+LOOKUP input_buffer 1472
+LOOKUP input_buffer 1473
+LOOKUP input_buffer 1473
+LOOKUP input_buffer 1473
+LOOKUP input_buffer 1473
+LOOKUP input_buffer 1473
+LOOKUP input_buffer 1480
+LOOKUP input_buffer 1480
+LOOKUP input_buffer 1480
+LOOKUP input_buffer 1482
+LOOKUP input_buffer 1487
+LOOKUP input_buffer 1521
+LOOKUP input_buffer 1521
+LOOKUP input_buffer 1521
+LOOKUP input_buffer 1521
+LOOKUP input_buffer 1521
+DECLARE new_item cJSON* 1492
+LOOKUP cJSON_New_Item 1492
+LOOKUP input_buffer 1492
+LOOKUP new_item 1493
+LOOKUP head 1499
+LOOKUP current_item 1502
+LOOKUP head 1502
+LOOKUP new_item 1502
+LOOKUP current_item 1507
+LOOKUP new_item 1507
+LOOKUP new_item 1508
+LOOKUP current_item 1508
+LOOKUP current_item 1509
+LOOKUP new_item 1509
+LOOKUP input_buffer 1513
+LOOKUP buffer_skip_whitespace 1514
+LOOKUP input_buffer 1514
+LOOKUP parse_value 1515
+LOOKUP current_item 1515
+LOOKUP input_buffer 1515
+LOOKUP buffer_skip_whitespace 1519
+LOOKUP input_buffer 1519
+LOOKUP input_buffer 1523
+LOOKUP input_buffer 1523
+LOOKUP input_buffer 1523
+LOOKUP input_buffer 1523
+LOOKUP input_buffer 1523
+LOOKUP input_buffer 1529
+LOOKUP head 1531
+LOOKUP head 1532
+LOOKUP current_item 1532
+LOOKUP item 1535
+LOOKUP item 1536
+LOOKUP head 1536
+LOOKUP input_buffer 1538
+LOOKUP head 1543
+LOOKUP cJSON_Delete 1545
+LOOKUP head 1545
+DECLARE print_array function 1552
+DECLARE item cJSON* 1552
+DECLARE output_buffer printbuffer* 1552
+DECLARE output_pointer unsigned_char* 1554
+DECLARE length size_t 1555
+DECLARE current_element cJSON* 1556
+LOOKUP item 1556
+LOOKUP output_buffer 1558
+LOOKUP output_pointer 1565
+LOOKUP ensure 1565
+LOOKUP output_buffer 1565
+LOOKUP output_pointer 1566
+LOOKUP output_pointer 1571
+LOOKUP output_buffer 1572
+LOOKUP output_buffer 1573
+LOOKUP current_element 1575
+LOOKUP print_value 1577
+LOOKUP current_element 1577
+LOOKUP output_buffer 1577
+LOOKUP update_offset 1581
+LOOKUP output_buffer 1581
+LOOKUP current_element 1582
+LOOKUP length 1584
+LOOKUP output_buffer 1584
+LOOKUP output_pointer 1585
+LOOKUP ensure 1585
+LOOKUP output_buffer 1585
+LOOKUP length 1585
+LOOKUP output_pointer 1586
+LOOKUP output_pointer 1590
+LOOKUP output_buffer 1591
+LOOKUP output_pointer 1593
+LOOKUP output_pointer 1595
+LOOKUP output_buffer 1596
+LOOKUP length 1596
+LOOKUP current_element 1598
+LOOKUP current_element 1598
+LOOKUP output_pointer 1601
+LOOKUP ensure 1601
+LOOKUP output_buffer 1601
+LOOKUP output_pointer 1602
+LOOKUP output_pointer 1606
+LOOKUP output_pointer 1607
+LOOKUP output_buffer 1608
+DECLARE parse_object function 1614
+DECLARE item cJSON* 1614
+DECLARE input_buffer parse_buffer* 1614
+DECLARE head cJSON* 1616
+DECLARE current_item cJSON* 1617
+LOOKUP input_buffer 1619
+LOOKUP input_buffer 1623
+LOOKUP input_buffer 1625
+LOOKUP input_buffer 1625
+LOOKUP input_buffer 1625
+LOOKUP input_buffer 1625
+LOOKUP input_buffer 1625
+LOOKUP input_buffer 1630
+LOOKUP buffer_skip_whitespace 1631
+LOOKUP input_buffer 1631
+LOOKUP input_buffer 1632
+LOOKUP input_buffer 1632
+LOOKUP input_buffer 1632
+LOOKUP input_buffer 1632
+LOOKUP input_buffer 1632
+LOOKUP input_buffer 1638
+LOOKUP input_buffer 1638
+LOOKUP input_buffer 1638
+LOOKUP input_buffer 1640
+LOOKUP input_buffer 1645
+LOOKUP input_buffer 1702
+LOOKUP input_buffer 1702
+LOOKUP input_buffer 1702
+LOOKUP input_buffer 1702
+LOOKUP input_buffer 1702
+DECLARE new_item cJSON* 1650
+LOOKUP cJSON_New_Item 1650
+LOOKUP input_buffer 1650
+LOOKUP new_item 1651
+LOOKUP head 1657
+LOOKUP current_item 1660
+LOOKUP head 1660
+LOOKUP new_item 1660
+LOOKUP current_item 1665
+LOOKUP new_item 1665
+LOOKUP new_item 1666
+LOOKUP current_item 1666
+LOOKUP current_item 1667
+LOOKUP new_item 1667
+LOOKUP input_buffer 1670
+LOOKUP input_buffer 1670
+LOOKUP input_buffer 1670
+LOOKUP input_buffer 1676
+LOOKUP buffer_skip_whitespace 1677
+LOOKUP input_buffer 1677
+LOOKUP parse_string 1678
+LOOKUP current_item 1678
+LOOKUP input_buffer 1678
+LOOKUP buffer_skip_whitespace 1682
+LOOKUP input_buffer 1682
+LOOKUP current_item 1685
+LOOKUP current_item 1685
+LOOKUP current_item 1686
+LOOKUP input_buffer 1688
+LOOKUP input_buffer 1688
+LOOKUP input_buffer 1688
+LOOKUP input_buffer 1688
+LOOKUP input_buffer 1688
+LOOKUP input_buffer 1694
+LOOKUP buffer_skip_whitespace 1695
+LOOKUP input_buffer 1695
+LOOKUP parse_value 1696
+LOOKUP current_item 1696
+LOOKUP input_buffer 1696
+LOOKUP buffer_skip_whitespace 1700
+LOOKUP input_buffer 1700
+LOOKUP input_buffer 1704
+LOOKUP input_buffer 1704
+LOOKUP input_buffer 1704
+LOOKUP input_buffer 1704
+LOOKUP input_buffer 1704
+LOOKUP input_buffer 1710
+LOOKUP head 1712
+LOOKUP head 1713
+LOOKUP current_item 1713
+LOOKUP item 1716
+LOOKUP item 1717
+LOOKUP head 1717
+LOOKUP input_buffer 1719
+LOOKUP head 1723
+LOOKUP cJSON_Delete 1725
+LOOKUP head 1725
+DECLARE print_object function 1732
+DECLARE item cJSON* 1732
+DECLARE output_buffer printbuffer* 1732
+DECLARE output_pointer unsigned_char* 1734
+DECLARE length size_t 1735
+DECLARE current_item cJSON* 1736
+LOOKUP item 1736
+LOOKUP output_buffer 1738
+LOOKUP length 1744
+LOOKUP output_buffer 1744
+LOOKUP output_pointer 1745
+LOOKUP ensure 1745
+LOOKUP output_buffer 1745
+LOOKUP length 1745
+LOOKUP output_pointer 1746
+LOOKUP output_pointer 1751
+LOOKUP output_buffer 1752
+LOOKUP output_buffer 1753
+LOOKUP output_pointer 1755
+LOOKUP output_buffer 1757
+LOOKUP length 1757
+LOOKUP current_item 1759
+LOOKUP output_buffer 1761
+DECLARE i size_t 1763
+LOOKUP output_pointer 1764
+LOOKUP ensure 1764
+LOOKUP output_buffer 1764
+LOOKUP output_buffer 1764
+LOOKUP output_pointer 1765
+LOOKUP i 1769
+LOOKUP i 1769
+LOOKUP output_buffer 1769
+LOOKUP i 1769
+LOOKUP output_pointer 1771
+LOOKUP output_buffer 1773
+LOOKUP output_buffer 1773
+LOOKUP print_string_ptr 1777
+LOOKUP current_item 1777
+LOOKUP output_buffer 1777
+LOOKUP update_offset 1781
+LOOKUP output_buffer 1781
+LOOKUP length 1783
+LOOKUP output_buffer 1783
+LOOKUP output_pointer 1784
+LOOKUP ensure 1784
+LOOKUP output_buffer 1784
+LOOKUP length 1784
+LOOKUP output_pointer 1785
+LOOKUP output_pointer 1789
+LOOKUP output_buffer 1790
+LOOKUP output_pointer 1792
+LOOKUP output_buffer 1794
+LOOKUP length 1794
+LOOKUP print_value 1797
+LOOKUP current_item 1797
+LOOKUP output_buffer 1797
+LOOKUP update_offset 1801
+LOOKUP output_buffer 1801
+LOOKUP length 1804
+LOOKUP output_buffer 1804
+LOOKUP current_item 1804
+LOOKUP output_pointer 1805
+LOOKUP ensure 1805
+LOOKUP output_buffer 1805
+LOOKUP length 1805
+LOOKUP output_pointer 1806
+LOOKUP current_item 1810
+LOOKUP output_pointer 1812
+LOOKUP output_buffer 1815
+LOOKUP output_pointer 1817
+LOOKUP output_pointer 1819
+LOOKUP output_buffer 1820
+LOOKUP length 1820
+LOOKUP current_item 1822
+LOOKUP current_item 1822
+LOOKUP output_pointer 1825
+LOOKUP ensure 1825
+LOOKUP output_buffer 1825
+LOOKUP output_buffer 1825
+LOOKUP output_buffer 1825
+LOOKUP output_pointer 1826
+LOOKUP output_buffer 1830
+DECLARE i size_t 1832
+LOOKUP i 1833
+LOOKUP i 1833
+LOOKUP output_buffer 1833
+LOOKUP i 1833
+LOOKUP output_pointer 1835
+LOOKUP output_pointer 1838
+LOOKUP output_pointer 1839
+LOOKUP output_buffer 1840
+DECLARE cJSON_GetArraySize function 1846
+DECLARE array cJSON* 1846
+DECLARE child cJSON* 1848
+DECLARE size size_t 1849
+LOOKUP array 1851
+LOOKUP child 1856
+LOOKUP array 1856
+LOOKUP child 1858
+LOOKUP size 1860
+LOOKUP child 1861
+LOOKUP child 1861
+LOOKUP size 1866
+DECLARE get_array_item function 1869
+DECLARE array cJSON* 1869
+DECLARE index size_t 1869
+DECLARE current_child cJSON* 1871
+LOOKUP array 1873
+LOOKUP current_child 1878
+LOOKUP array 1878
+LOOKUP current_child 1879
+LOOKUP index 1879
+LOOKUP index 1881
+LOOKUP current_child 1882
+LOOKUP current_child 1882
+LOOKUP current_child 1885
+DECLARE cJSON_GetArrayItem function 1888
+DECLARE array cJSON* 1888
+DECLARE index int 1888
+LOOKUP index 1890
+LOOKUP get_array_item 1895
+LOOKUP array 1895
+LOOKUP index 1895
+DECLARE get_object_item function 1898
+DECLARE object cJSON* 1898
+DECLARE name char* 1898
+DECLARE case_sensitive cJSON_bool 1898
+DECLARE current_element cJSON* 1900
+LOOKUP object 1902
+LOOKUP name 1902
+LOOKUP current_element 1907
+LOOKUP object 1907
+LOOKUP case_sensitive 1908
+LOOKUP current_element 1910
+LOOKUP current_element 1910
+LOOKUP strcmp 1910
+LOOKUP name 1910
+LOOKUP current_element 1910
+LOOKUP current_element 1912
+LOOKUP current_element 1912
+LOOKUP current_element 1917
+LOOKUP case_insensitive_strcmp 1917
+LOOKUP name 1917
+LOOKUP current_element 1917
+LOOKUP current_element 1919
+LOOKUP current_element 1919
+LOOKUP current_element 1923
+LOOKUP current_element 1923
+LOOKUP current_element 1927
+DECLARE cJSON_GetObjectItem function 1930
+DECLARE object cJSON* 1930
+DECLARE string char* 1930
+LOOKUP get_object_item 1932
+LOOKUP object 1932
+LOOKUP string 1932
+DECLARE cJSON_GetObjectItemCaseSensitive function 1935
+DECLARE object cJSON* 1935
+DECLARE string char* 1935
+LOOKUP get_object_item 1937
+LOOKUP object 1937
+LOOKUP string 1937
+DECLARE cJSON_HasObjectItem function 1940
+DECLARE object cJSON* 1940
+DECLARE string char* 1940
+LOOKUP cJSON_GetObjectItem 1942
+LOOKUP object 1942
+LOOKUP string 1942
+DECLARE suffix_object function 1946
+DECLARE prev cJSON* 1946
+DECLARE item cJSON* 1946
+LOOKUP prev 1948
+LOOKUP item 1948
+LOOKUP item 1949
+LOOKUP prev 1949
+DECLARE create_reference function 1953
+DECLARE item cJSON* 1953
+DECLARE hooks internal_hooks* 1953
+DECLARE reference cJSON* 1955
+LOOKUP item 1956
+LOOKUP reference 1961
+LOOKUP cJSON_New_Item 1961
+LOOKUP hooks 1961
+LOOKUP reference 1962
+LOOKUP memcpy 1967
+LOOKUP reference 1967
+LOOKUP item 1967
+LOOKUP reference 1968
+LOOKUP reference 1969
+LOOKUP reference 1970
+LOOKUP reference 1970
+LOOKUP reference 1971
+DECLARE add_item_to_array function 1974
+DECLARE array cJSON* 1974
+DECLARE item cJSON* 1974
+DECLARE child cJSON* 1976
+LOOKUP item 1978
+LOOKUP array 1978
+LOOKUP array 1978
+LOOKUP item 1978
+LOOKUP child 1983
+LOOKUP array 1983
+LOOKUP child 1987
+LOOKUP array 1990
+LOOKUP item 1990
+LOOKUP item 1991
+LOOKUP item 1991
+LOOKUP item 1992
+LOOKUP child 1997
+LOOKUP suffix_object 1999
+LOOKUP child 1999
+LOOKUP item 1999
+LOOKUP array 2000
+LOOKUP item 2000
+DECLARE cJSON_AddItemToArray function 2008
+DECLARE array cJSON* 2008
+DECLARE item cJSON* 2008
+LOOKUP add_item_to_array 2010
+LOOKUP array 2010
+LOOKUP item 2010
+DECLARE cast_away_const function 2020
+DECLARE string void* 2020
+LOOKUP string 2022
+DECLARE add_item_to_object function 2029
+DECLARE object cJSON* 2029
+DECLARE string char* 2029
+DECLARE item cJSON* 2029
+DECLARE hooks internal_hooks* 2029
+DECLARE constant_key cJSON_bool 2029
+DECLARE new_key char* 2031
+DECLARE new_type int 2032
+LOOKUP object 2034
+LOOKUP string 2034
+LOOKUP item 2034
+LOOKUP object 2034
+LOOKUP item 2034
+LOOKUP constant_key 2039
+LOOKUP new_key 2041
+LOOKUP cast_away_const 2041
+LOOKUP string 2041
+LOOKUP new_type 2042
+LOOKUP item 2042
+LOOKUP new_key 2046
+LOOKUP cJSON_strdup 2046
+LOOKUP string 2046
+LOOKUP hooks 2046
+LOOKUP new_key 2047
+LOOKUP new_type 2052
+LOOKUP item 2052
+LOOKUP item 2055
+LOOKUP item 2055
+LOOKUP hooks 2057
+LOOKUP item 2057
+LOOKUP item 2060
+LOOKUP new_key 2060
+LOOKUP item 2061
+LOOKUP new_type 2061
+LOOKUP add_item_to_array 2063
+LOOKUP object 2063
+LOOKUP item 2063
+DECLARE cJSON_AddItemToObject function 2066
+DECLARE object cJSON* 2066
+DECLARE string char* 2066
+DECLARE item cJSON* 2066
+LOOKUP add_item_to_object 2068
+LOOKUP object 2068
+LOOKUP string 2068
+LOOKUP item 2068
+LOOKUP global_hooks 2068
+DECLARE cJSON_AddItemToObjectCS function 2072
+DECLARE object cJSON* 2072
+DECLARE string char* 2072
+DECLARE item cJSON* 2072
+LOOKUP add_item_to_object 2074
+LOOKUP object 2074
+LOOKUP string 2074
+LOOKUP item 2074
+LOOKUP global_hooks 2074
+DECLARE cJSON_AddItemReferenceToArray function 2077
+DECLARE array cJSON* 2077
+DECLARE item cJSON* 2077
+LOOKUP array 2079
+LOOKUP add_item_to_array 2084
+LOOKUP array 2084
+LOOKUP create_reference 2084
+LOOKUP item 2084
+LOOKUP global_hooks 2084
+DECLARE cJSON_AddItemReferenceToObject function 2087
+DECLARE object cJSON* 2087
+DECLARE string char* 2087
+DECLARE item cJSON* 2087
+LOOKUP object 2089
+LOOKUP string 2089
+LOOKUP add_item_to_object 2094
+LOOKUP object 2094
+LOOKUP string 2094
+LOOKUP create_reference 2094
+LOOKUP item 2094
+LOOKUP global_hooks 2094
+LOOKUP global_hooks 2094
+DECLARE cJSON_AddNullToObject function 2097
+DECLARE object cJSON* 2097
+DECLARE name char* 2097
+DECLARE null cJSON* 2099
+LOOKUP cJSON_CreateNull 2099
+LOOKUP add_item_to_object 2100
+LOOKUP object 2100
+LOOKUP name 2100
+LOOKUP null 2100
+LOOKUP global_hooks 2100
+LOOKUP null 2102
+LOOKUP cJSON_Delete 2105
+LOOKUP null 2105
+DECLARE cJSON_AddTrueToObject function 2109
+DECLARE object cJSON* 2109
+DECLARE name char* 2109
+DECLARE true_item cJSON* 2111
+LOOKUP cJSON_CreateTrue 2111
+LOOKUP add_item_to_object 2112
+LOOKUP object 2112
+LOOKUP name 2112
+LOOKUP true_item 2112
+LOOKUP global_hooks 2112
+LOOKUP true_item 2114
+LOOKUP cJSON_Delete 2117
+LOOKUP true_item 2117
+DECLARE cJSON_AddFalseToObject function 2121
+DECLARE object cJSON* 2121
+DECLARE name char* 2121
+DECLARE false_item cJSON* 2123
+LOOKUP cJSON_CreateFalse 2123
+LOOKUP add_item_to_object 2124
+LOOKUP object 2124
+LOOKUP name 2124
+LOOKUP false_item 2124
+LOOKUP global_hooks 2124
+LOOKUP false_item 2126
+LOOKUP cJSON_Delete 2129
+LOOKUP false_item 2129
+DECLARE cJSON_AddBoolToObject function 2133
+DECLARE object cJSON* 2133
+DECLARE name char* 2133
+DECLARE boolean cJSON_bool 2133
+DECLARE bool_item cJSON* 2135
+LOOKUP cJSON_CreateBool 2135
+LOOKUP boolean 2135
+LOOKUP add_item_to_object 2136
+LOOKUP object 2136
+LOOKUP name 2136
+LOOKUP bool_item 2136
+LOOKUP global_hooks 2136
+LOOKUP bool_item 2138
+LOOKUP cJSON_Delete 2141
+LOOKUP bool_item 2141
+DECLARE cJSON_AddNumberToObject function 2145
+DECLARE object cJSON* 2145
+DECLARE name char* 2145
+DECLARE number double 2145
+DECLARE number_item cJSON* 2147
+LOOKUP cJSON_CreateNumber 2147
+LOOKUP number 2147
+LOOKUP add_item_to_object 2148
+LOOKUP object 2148
+LOOKUP name 2148
+LOOKUP number_item 2148
+LOOKUP global_hooks 2148
+LOOKUP number_item 2150
+LOOKUP cJSON_Delete 2153
+LOOKUP number_item 2153
+DECLARE cJSON_AddStringToObject function 2157
+DECLARE object cJSON* 2157
+DECLARE name char* 2157
+DECLARE string char* 2157
+DECLARE string_item cJSON* 2159
+LOOKUP cJSON_CreateString 2159
+LOOKUP string 2159
+LOOKUP add_item_to_object 2160
+LOOKUP object 2160
+LOOKUP name 2160
+LOOKUP string_item 2160
+LOOKUP global_hooks 2160
+LOOKUP string_item 2162
+LOOKUP cJSON_Delete 2165
+LOOKUP string_item 2165
+DECLARE cJSON_AddRawToObject function 2169
+DECLARE object cJSON* 2169
+DECLARE name char* 2169
+DECLARE raw char* 2169
+DECLARE raw_item cJSON* 2171
+LOOKUP cJSON_CreateRaw 2171
+LOOKUP raw 2171
+LOOKUP add_item_to_object 2172
+LOOKUP object 2172
+LOOKUP name 2172
+LOOKUP raw_item 2172
+LOOKUP global_hooks 2172
+LOOKUP raw_item 2174
+LOOKUP cJSON_Delete 2177
+LOOKUP raw_item 2177
+DECLARE cJSON_AddObjectToObject function 2181
+DECLARE object cJSON* 2181
+DECLARE name char* 2181
+DECLARE object_item cJSON* 2183
+LOOKUP cJSON_CreateObject 2183
+LOOKUP add_item_to_object 2184
+LOOKUP object 2184
+LOOKUP name 2184
+LOOKUP object_item 2184
+LOOKUP global_hooks 2184
+LOOKUP object_item 2186
+LOOKUP cJSON_Delete 2189
+LOOKUP object_item 2189
+DECLARE cJSON_AddArrayToObject function 2193
+DECLARE object cJSON* 2193
+DECLARE name char* 2193
+DECLARE array cJSON* 2195
+LOOKUP cJSON_CreateArray 2195
+LOOKUP add_item_to_object 2196
+LOOKUP object 2196
+LOOKUP name 2196
+LOOKUP array 2196
+LOOKUP global_hooks 2196
+LOOKUP array 2198
+LOOKUP cJSON_Delete 2201
+LOOKUP array 2201
+DECLARE cJSON_DetachItemViaPointer function 2205
+DECLARE parent cJSON* 2205
+DECLARE item cJSON* 2205
+LOOKUP parent 2207
+LOOKUP item 2207
+LOOKUP item 2212
+LOOKUP parent 2212
+LOOKUP item 2215
+LOOKUP item 2215
+LOOKUP item 2217
+LOOKUP item 2220
+LOOKUP item 2220
+LOOKUP item 2223
+LOOKUP parent 2223
+LOOKUP parent 2226
+LOOKUP item 2226
+LOOKUP item 2228
+LOOKUP parent 2231
+LOOKUP item 2231
+LOOKUP item 2235
+LOOKUP item 2236
+LOOKUP item 2238
+DECLARE cJSON_DetachItemFromArray function 2241
+DECLARE array cJSON* 2241
+DECLARE which int 2241
+LOOKUP which 2243
+LOOKUP cJSON_DetachItemViaPointer 2248
+LOOKUP array 2248
+LOOKUP get_array_item 2248
+LOOKUP array 2248
+LOOKUP which 2248
+DECLARE cJSON_DeleteItemFromArray function 2251
+DECLARE array cJSON* 2251
+DECLARE which int 2251
+LOOKUP cJSON_Delete 2253
+LOOKUP cJSON_DetachItemFromArray 2253
+LOOKUP array 2253
+LOOKUP which 2253
+DECLARE cJSON_DetachItemFromObject function 2256
+DECLARE object cJSON* 2256
+DECLARE string char* 2256
+DECLARE to_detach cJSON* 2258
+LOOKUP cJSON_GetObjectItem 2258
+LOOKUP object 2258
+LOOKUP string 2258
+LOOKUP cJSON_DetachItemViaPointer 2260
+LOOKUP object 2260
+LOOKUP to_detach 2260
+DECLARE cJSON_DetachItemFromObjectCaseSensitive function 2263
+DECLARE object cJSON* 2263
+DECLARE string char* 2263
+DECLARE to_detach cJSON* 2265
+LOOKUP cJSON_GetObjectItemCaseSensitive 2265
+LOOKUP object 2265
+LOOKUP string 2265
+LOOKUP cJSON_DetachItemViaPointer 2267
+LOOKUP object 2267
+LOOKUP to_detach 2267
+DECLARE cJSON_DeleteItemFromObject function 2270
+DECLARE object cJSON* 2270
+DECLARE string char* 2270
+LOOKUP cJSON_Delete 2272
+LOOKUP cJSON_DetachItemFromObject 2272
+LOOKUP object 2272
+LOOKUP string 2272
+DECLARE cJSON_DeleteItemFromObjectCaseSensitive function 2275
+DECLARE object cJSON* 2275
+DECLARE string char* 2275
+LOOKUP cJSON_Delete 2277
+LOOKUP cJSON_DetachItemFromObjectCaseSensitive 2277
+LOOKUP object 2277
+LOOKUP string 2277
+DECLARE cJSON_InsertItemInArray function 2281
+DECLARE array cJSON* 2281
+DECLARE which int 2281
+DECLARE newitem cJSON* 2281
+DECLARE after_inserted cJSON* 2283
+LOOKUP which 2285
+LOOKUP newitem 2285
+LOOKUP after_inserted 2290
+LOOKUP get_array_item 2290
+LOOKUP array 2290
+LOOKUP which 2290
+LOOKUP after_inserted 2291
+LOOKUP add_item_to_array 2293
+LOOKUP array 2293
+LOOKUP newitem 2293
+LOOKUP after_inserted 2296
+LOOKUP array 2296
+LOOKUP after_inserted 2296
+LOOKUP newitem 2301
+LOOKUP after_inserted 2301
+LOOKUP newitem 2302
+LOOKUP after_inserted 2302
+LOOKUP after_inserted 2303
+LOOKUP newitem 2303
+LOOKUP after_inserted 2304
+LOOKUP array 2304
+LOOKUP array 2306
+LOOKUP newitem 2306
+LOOKUP newitem 2310
+LOOKUP newitem 2310
+DECLARE cJSON_ReplaceItemViaPointer function 2315
+DECLARE parent cJSON* 2315
+DECLARE item cJSON* 2315
+DECLARE replacement cJSON* 2315
+LOOKUP parent 2317
+LOOKUP parent 2317
+LOOKUP replacement 2317
+LOOKUP item 2317
+LOOKUP replacement 2322
+LOOKUP item 2322
+LOOKUP replacement 2327
+LOOKUP item 2327
+LOOKUP replacement 2328
+LOOKUP item 2328
+LOOKUP replacement 2330
+LOOKUP replacement 2332
+LOOKUP replacement 2332
+LOOKUP parent 2334
+LOOKUP item 2334
+LOOKUP parent 2336
+LOOKUP parent 2336
+LOOKUP replacement 2338
+LOOKUP replacement 2338
+LOOKUP parent 2340
+LOOKUP replacement 2340
+LOOKUP replacement 2347
+LOOKUP replacement 2349
+LOOKUP replacement 2349
+LOOKUP replacement 2351
+LOOKUP parent 2353
+LOOKUP replacement 2353
+LOOKUP item 2357
+LOOKUP item 2358
+LOOKUP cJSON_Delete 2359
+LOOKUP item 2359
+DECLARE cJSON_ReplaceItemInArray function 2364
+DECLARE array cJSON* 2364
+DECLARE which int 2364
+DECLARE newitem cJSON* 2364
+LOOKUP which 2366
+LOOKUP cJSON_ReplaceItemViaPointer 2371
+LOOKUP array 2371
+LOOKUP get_array_item 2371
+LOOKUP array 2371
+LOOKUP which 2371
+LOOKUP newitem 2371
+DECLARE replace_item_in_object function 2374
+DECLARE object cJSON* 2374
+DECLARE string char* 2374
+DECLARE replacement cJSON* 2374
+DECLARE case_sensitive cJSON_bool 2374
+LOOKUP replacement 2376
+LOOKUP string 2376
+LOOKUP replacement 2382
+LOOKUP replacement 2382
+LOOKUP cJSON_free 2384
+LOOKUP replacement 2384
+LOOKUP replacement 2386
+LOOKUP cJSON_strdup 2386
+LOOKUP string 2386
+LOOKUP global_hooks 2386
+LOOKUP replacement 2387
+LOOKUP replacement 2392
+LOOKUP cJSON_ReplaceItemViaPointer 2394
+LOOKUP object 2394
+LOOKUP get_object_item 2394
+LOOKUP object 2394
+LOOKUP string 2394
+LOOKUP case_sensitive 2394
+LOOKUP replacement 2394
+DECLARE cJSON_ReplaceItemInObject function 2397
+DECLARE object cJSON* 2397
+DECLARE string char* 2397
+DECLARE newitem cJSON* 2397
+LOOKUP replace_item_in_object 2399
+LOOKUP object 2399
+LOOKUP string 2399
+LOOKUP newitem 2399
+DECLARE cJSON_ReplaceItemInObjectCaseSensitive function 2402
+DECLARE object cJSON* 2402
+DECLARE string char* 2402
+DECLARE newitem cJSON* 2402
+LOOKUP replace_item_in_object 2404
+LOOKUP object 2404
+LOOKUP string 2404
+LOOKUP newitem 2404
+DECLARE cJSON_CreateNull function 2408
+DECLARE item cJSON* 2410
+LOOKUP cJSON_New_Item 2410
+LOOKUP global_hooks 2410
+LOOKUP item 2411
+LOOKUP item 2413
+LOOKUP item 2416
+DECLARE cJSON_CreateTrue function 2419
+DECLARE item cJSON* 2421
+LOOKUP cJSON_New_Item 2421
+LOOKUP global_hooks 2421
+LOOKUP item 2422
+LOOKUP item 2424
+LOOKUP item 2427
+DECLARE cJSON_CreateFalse function 2430
+DECLARE item cJSON* 2432
+LOOKUP cJSON_New_Item 2432
+LOOKUP global_hooks 2432
+LOOKUP item 2433
+LOOKUP item 2435
+LOOKUP item 2438
+DECLARE cJSON_CreateBool function 2441
+DECLARE boolean cJSON_bool 2441
+DECLARE item cJSON* 2443
+LOOKUP cJSON_New_Item 2443
+LOOKUP global_hooks 2443
+LOOKUP item 2444
+LOOKUP item 2446
+LOOKUP boolean 2446
+LOOKUP item 2449
+DECLARE cJSON_CreateNumber function 2452
+DECLARE num double 2452
+DECLARE item cJSON* 2454
+LOOKUP cJSON_New_Item 2454
+LOOKUP global_hooks 2454
+LOOKUP item 2455
+LOOKUP item 2457
+LOOKUP item 2458
+LOOKUP num 2458
+LOOKUP num 2461
+LOOKUP item 2463
+LOOKUP num 2465
+LOOKUP item 2467
+LOOKUP item 2471
+LOOKUP num 2471
+LOOKUP item 2475
+DECLARE cJSON_CreateString function 2478
+DECLARE string char* 2478
+DECLARE item cJSON* 2480
+LOOKUP cJSON_New_Item 2480
+LOOKUP global_hooks 2480
+LOOKUP item 2481
+LOOKUP item 2483
+LOOKUP item 2484
+LOOKUP cJSON_strdup 2484
+LOOKUP string 2484
+LOOKUP global_hooks 2484
+LOOKUP item 2485
+LOOKUP cJSON_Delete 2487
+LOOKUP item 2487
+LOOKUP item 2492
+DECLARE cJSON_CreateStringReference function 2495
+DECLARE string char* 2495
+DECLARE item cJSON* 2497
+LOOKUP cJSON_New_Item 2497
+LOOKUP global_hooks 2497
+LOOKUP item 2498
+LOOKUP item 2500
+LOOKUP item 2501
+LOOKUP cast_away_const 2501
+LOOKUP string 2501
+LOOKUP item 2504
+DECLARE cJSON_CreateObjectReference function 2507
+DECLARE child cJSON* 2507
+DECLARE item cJSON* 2509
+LOOKUP cJSON_New_Item 2509
+LOOKUP global_hooks 2509
+LOOKUP item 2510
+LOOKUP item 2511
+LOOKUP item 2512
+LOOKUP cast_away_const 2512
+LOOKUP child 2512
+LOOKUP item 2515
+DECLARE cJSON_CreateArrayReference function 2518
+DECLARE child cJSON* 2518
+DECLARE item cJSON* 2519
+LOOKUP cJSON_New_Item 2519
+LOOKUP global_hooks 2519
+LOOKUP item 2520
+LOOKUP item 2521
+LOOKUP item 2522
+LOOKUP cast_away_const 2522
+LOOKUP child 2522
+LOOKUP item 2525
+DECLARE cJSON_CreateRaw function 2528
+DECLARE raw char* 2528
+DECLARE item cJSON* 2530
+LOOKUP cJSON_New_Item 2530
+LOOKUP global_hooks 2530
+LOOKUP item 2531
+LOOKUP item 2533
+LOOKUP item 2534
+LOOKUP cJSON_strdup 2534
+LOOKUP raw 2534
+LOOKUP global_hooks 2534
+LOOKUP item 2535
+LOOKUP cJSON_Delete 2537
+LOOKUP item 2537
+LOOKUP item 2542
+DECLARE cJSON_CreateArray function 2545
+DECLARE item cJSON* 2547
+LOOKUP cJSON_New_Item 2547
+LOOKUP global_hooks 2547
+LOOKUP item 2548
+LOOKUP item 2550
+LOOKUP item 2553
+DECLARE cJSON_CreateObject function 2556
+DECLARE item cJSON* 2558
+LOOKUP cJSON_New_Item 2558
+LOOKUP global_hooks 2558
+LOOKUP item 2559
+LOOKUP item 2561
+LOOKUP item 2564
+DECLARE cJSON_CreateIntArray function 2568
+DECLARE numbers int* 2568
+DECLARE count int 2568
+DECLARE i size_t 2570
+DECLARE n cJSON* 2571
+DECLARE p cJSON* 2572
+DECLARE a cJSON* 2573
+LOOKUP count 2575
+LOOKUP numbers 2575
+LOOKUP a 2580
+LOOKUP cJSON_CreateArray 2580
+LOOKUP i 2582
+LOOKUP a 2582
+LOOKUP i 2582
+LOOKUP count 2582
+LOOKUP i 2582
+LOOKUP n 2584
+LOOKUP cJSON_CreateNumber 2584
+LOOKUP numbers 2584
+LOOKUP i 2584
+LOOKUP n 2585
+LOOKUP cJSON_Delete 2587
+LOOKUP a 2587
+LOOKUP i 2590
+LOOKUP a 2592
+LOOKUP n 2592
+LOOKUP suffix_object 2596
+LOOKUP p 2596
+LOOKUP n 2596
+LOOKUP p 2598
+LOOKUP n 2598
+LOOKUP a 2601
+LOOKUP a 2601
+LOOKUP a 2602
+LOOKUP n 2602
+LOOKUP a 2605
+DECLARE cJSON_CreateFloatArray function 2608
+DECLARE numbers float* 2608
+DECLARE count int 2608
+DECLARE i size_t 2610
+DECLARE n cJSON* 2611
+DECLARE p cJSON* 2612
+DECLARE a cJSON* 2613
+LOOKUP count 2615
+LOOKUP numbers 2615
+LOOKUP a 2620
+LOOKUP cJSON_CreateArray 2620
+LOOKUP i 2622
+LOOKUP a 2622
+LOOKUP i 2622
+LOOKUP count 2622
+LOOKUP i 2622
+LOOKUP n 2624
+LOOKUP cJSON_CreateNumber 2624
+LOOKUP numbers 2624
+LOOKUP i 2624
+LOOKUP n 2625
+LOOKUP cJSON_Delete 2627
+LOOKUP a 2627
+LOOKUP i 2630
+LOOKUP a 2632
+LOOKUP n 2632
+LOOKUP suffix_object 2636
+LOOKUP p 2636
+LOOKUP n 2636
+LOOKUP p 2638
+LOOKUP n 2638
+LOOKUP a 2641
+LOOKUP a 2641
+LOOKUP a 2642
+LOOKUP n 2642
+LOOKUP a 2645
+DECLARE cJSON_CreateDoubleArray function 2648
+DECLARE numbers double* 2648
+DECLARE count int 2648
+DECLARE i size_t 2650
+DECLARE n cJSON* 2651
+DECLARE p cJSON* 2652
+DECLARE a cJSON* 2653
+LOOKUP count 2655
+LOOKUP numbers 2655
+LOOKUP a 2660
+LOOKUP cJSON_CreateArray 2660
+LOOKUP i 2662
+LOOKUP a 2662
+LOOKUP i 2662
+LOOKUP count 2662
+LOOKUP i 2662
+LOOKUP n 2664
+LOOKUP cJSON_CreateNumber 2664
+LOOKUP numbers 2664
+LOOKUP i 2664
+LOOKUP n 2665
+LOOKUP cJSON_Delete 2667
+LOOKUP a 2667
+LOOKUP i 2670
+LOOKUP a 2672
+LOOKUP n 2672
+LOOKUP suffix_object 2676
+LOOKUP p 2676
+LOOKUP n 2676
+LOOKUP p 2678
+LOOKUP n 2678
+LOOKUP a 2681
+LOOKUP a 2681
+LOOKUP a 2682
+LOOKUP n 2682
+LOOKUP a 2685
+DECLARE cJSON_CreateStringArray function 2688
+DECLARE strings char** 2688
+DECLARE count int 2688
+DECLARE i size_t 2690
+DECLARE n cJSON* 2691
+DECLARE p cJSON* 2692
+DECLARE a cJSON* 2693
+LOOKUP count 2695
+LOOKUP strings 2695
+LOOKUP a 2700
+LOOKUP cJSON_CreateArray 2700
+LOOKUP i 2702
+LOOKUP a 2702
+LOOKUP i 2702
+LOOKUP count 2702
+LOOKUP i 2702
+LOOKUP n 2704
+LOOKUP cJSON_CreateString 2704
+LOOKUP strings 2704
+LOOKUP i 2704
+LOOKUP n 2705
+LOOKUP cJSON_Delete 2707
+LOOKUP a 2707
+LOOKUP i 2710
+LOOKUP a 2712
+LOOKUP n 2712
+LOOKUP suffix_object 2716
+LOOKUP p 2716
+LOOKUP n 2716
+LOOKUP p 2718
+LOOKUP n 2718
+LOOKUP a 2721
+LOOKUP a 2721
+LOOKUP a 2722
+LOOKUP n 2722
+LOOKUP a 2725
+DECLARE cJSON_Duplicate function 2729
+DECLARE item cJSON* 2729
+DECLARE recurse cJSON_bool 2729
+DECLARE newitem cJSON* 2731
+DECLARE child cJSON* 2732
+DECLARE next cJSON* 2733
+DECLARE newchild cJSON* 2734
+LOOKUP item 2737
+LOOKUP newitem 2742
+LOOKUP cJSON_New_Item 2742
+LOOKUP global_hooks 2742
+LOOKUP newitem 2743
+LOOKUP newitem 2748
+LOOKUP item 2748
+LOOKUP newitem 2749
+LOOKUP item 2749
+LOOKUP newitem 2750
+LOOKUP item 2750
+LOOKUP item 2751
+LOOKUP newitem 2753
+LOOKUP cJSON_strdup 2753
+LOOKUP item 2753
+LOOKUP global_hooks 2753
+LOOKUP newitem 2754
+LOOKUP item 2759
+LOOKUP newitem 2761
+LOOKUP item 2761
+LOOKUP item 2761
+LOOKUP cJSON_strdup 2761
+LOOKUP item 2761
+LOOKUP global_hooks 2761
+LOOKUP newitem 2762
+LOOKUP recurse 2768
+LOOKUP newitem 2770
+LOOKUP child 2773
+LOOKUP item 2773
+LOOKUP child 2774
+LOOKUP newchild 2776
+LOOKUP cJSON_Duplicate 2776
+LOOKUP child 2776
+LOOKUP newchild 2777
+LOOKUP next 2781
+LOOKUP next 2784
+LOOKUP newchild 2784
+LOOKUP newchild 2785
+LOOKUP next 2785
+LOOKUP next 2786
+LOOKUP newchild 2786
+LOOKUP newitem 2791
+LOOKUP newchild 2791
+LOOKUP next 2792
+LOOKUP newchild 2792
+LOOKUP child 2794
+LOOKUP child 2794
+LOOKUP newitem 2796
+LOOKUP newitem 2796
+LOOKUP newitem 2798
+LOOKUP newchild 2798
+LOOKUP newitem 2801
+LOOKUP newitem 2804
+LOOKUP cJSON_Delete 2806
+LOOKUP newitem 2806
+DECLARE skip_oneline_comment function 2812
+DECLARE input char** 2812
+LOOKUP input 2814
+LOOKUP input 2816
+LOOKUP input 2816
+LOOKUP input 2818
+LOOKUP input 2819
+DECLARE skip_multiline_comment function 2825
+DECLARE input char** 2825
+LOOKUP input 2827
+LOOKUP input 2829
+LOOKUP input 2829
+LOOKUP input 2831
+LOOKUP input 2831
+LOOKUP input 2833
+DECLARE minify_string function 2839
+DECLARE input char** 2839
+DECLARE output char** 2839
+LOOKUP output 2840
+LOOKUP input 2840
+LOOKUP input 2841
+LOOKUP output 2842
+LOOKUP input 2845
+LOOKUP input 2845
+LOOKUP output 2845
+LOOKUP output 2846
+LOOKUP input 2846
+LOOKUP input 2848
+LOOKUP output 2849
+LOOKUP input 2850
+LOOKUP output 2851
+LOOKUP input 2853
+LOOKUP input 2853
+LOOKUP output 2854
+LOOKUP input 2854
+LOOKUP input 2855
+LOOKUP output 2856
+DECLARE cJSON_Minify function 2861
+DECLARE json char* 2861
+DECLARE into char* 2863
+LOOKUP json 2863
+LOOKUP json 2865
+LOOKUP json 2870
+LOOKUP json 2872
+LOOKUP json 2878
+LOOKUP json 2882
+LOOKUP skip_oneline_comment 2884
+LOOKUP json 2884
+LOOKUP json 2886
+LOOKUP skip_multiline_comment 2888
+LOOKUP json 2888
+LOOKUP json 2890
+LOOKUP minify_string 2895
+LOOKUP json 2895
+LOOKUP into 2895
+LOOKUP into 2899
+LOOKUP json 2899
+LOOKUP json 2900
+LOOKUP into 2901
+LOOKUP into 2906
+DECLARE cJSON_IsInvalid function 2909
+DECLARE item cJSON* 2909
+LOOKUP item 2911
+LOOKUP item 2916
+DECLARE cJSON_IsFalse function 2919
+DECLARE item cJSON* 2919
+LOOKUP item 2921
+LOOKUP item 2926
+DECLARE cJSON_IsTrue function 2929
+DECLARE item cJSON* 2929
+LOOKUP item 2931
+LOOKUP item 2936
+DECLARE cJSON_IsBool function 2940
+DECLARE item cJSON* 2940
+LOOKUP item 2942
+LOOKUP item 2947
+DECLARE cJSON_IsNull function 2949
+DECLARE item cJSON* 2949
+LOOKUP item 2951
+LOOKUP item 2956
+DECLARE cJSON_IsNumber function 2959
+DECLARE item cJSON* 2959
+LOOKUP item 2961
+LOOKUP item 2966
+DECLARE cJSON_IsString function 2969
+DECLARE item cJSON* 2969
+LOOKUP item 2971
+LOOKUP item 2976
+DECLARE cJSON_IsArray function 2979
+DECLARE item cJSON* 2979
+LOOKUP item 2981
+LOOKUP item 2986
+DECLARE cJSON_IsObject function 2989
+DECLARE item cJSON* 2989
+LOOKUP item 2991
+LOOKUP item 2996
+DECLARE cJSON_IsRaw function 2999
+DECLARE item cJSON* 2999
+LOOKUP item 3001
+LOOKUP item 3006
+DECLARE cJSON_Compare function 3009
+DECLARE a cJSON* 3009
+DECLARE b cJSON* 3009
+DECLARE case_sensitive cJSON_bool 3009
+LOOKUP a 3011
+LOOKUP b 3011
+LOOKUP a 3011
+LOOKUP b 3011
+LOOKUP a 3017
+LOOKUP a 3034
+LOOKUP b 3034
+LOOKUP a 3039
+LOOKUP compare_double 3048
+LOOKUP a 3048
+LOOKUP b 3048
+LOOKUP a 3056
+LOOKUP b 3056
+LOOKUP strcmp 3060
+LOOKUP a 3060
+LOOKUP b 3060
+DECLARE a_element cJSON* 3069
+LOOKUP a 3069
+DECLARE b_element cJSON* 3070
+LOOKUP b 3070
+LOOKUP a_element 3072
+LOOKUP b_element 3072
+LOOKUP cJSON_Compare 3074
+LOOKUP a_element 3074
+LOOKUP b_element 3074
+LOOKUP case_sensitive 3074
+LOOKUP a_element 3079
+LOOKUP a_element 3079
+LOOKUP b_element 3080
+LOOKUP b_element 3080
+LOOKUP a_element 3084
+LOOKUP b_element 3084
+DECLARE a_element cJSON* 3093
+DECLARE b_element cJSON* 3094
+LOOKUP a_element 3095
+LOOKUP a 3095
+LOOKUP a 3095
+LOOKUP a_element 3095
+LOOKUP a_element 3095
+LOOKUP a_element 3095
+LOOKUP b_element 3098
+LOOKUP get_object_item 3098
+LOOKUP b 3098
+LOOKUP a_element 3098
+LOOKUP case_sensitive 3098
+LOOKUP b_element 3099
+LOOKUP cJSON_Compare 3104
+LOOKUP a_element 3104
+LOOKUP b_element 3104
+LOOKUP case_sensitive 3104
+LOOKUP b_element 3112
+LOOKUP b 3112
+LOOKUP b 3112
+LOOKUP b_element 3112
+LOOKUP b_element 3112
+LOOKUP b_element 3112
+LOOKUP a_element 3114
+LOOKUP get_object_item 3114
+LOOKUP a 3114
+LOOKUP b_element 3114
+LOOKUP case_sensitive 3114
+LOOKUP a_element 3115
+LOOKUP cJSON_Compare 3120
+LOOKUP b_element 3120
+LOOKUP a_element 3120
+LOOKUP case_sensitive 3120
+DECLARE cJSON_malloc function 3134
+DECLARE size size_t 3134
+LOOKUP global_hooks 3136
+LOOKUP size 3136
+DECLARE cJSON_free function 3139
+DECLARE object void* 3139
+LOOKUP global_hooks 3141
+LOOKUP object 3141
+LOOKUP object 3142
+DECLARE cJSON typedef 123
+DECLARE cJSON_Hooks typedef 130
+DECLARE cJSON_bool typedef 132
+DECLARE cJSON_Version function 141
+DECLARE cJSON_InitHooks function 144
+DECLARE cJSON_Parse function 148
+DECLARE cJSON_ParseWithLength function 149
+DECLARE cJSON_ParseWithOpts function 152
+DECLARE cJSON_ParseWithLengthOpts function 153
+DECLARE cJSON_Print function 156
+DECLARE cJSON_PrintUnformatted function 158
+DECLARE cJSON_PrintBuffered function 160
+DECLARE cJSON_PrintPreallocated function 163
+DECLARE cJSON_Delete function 165
+DECLARE cJSON_GetArraySize function 168
+DECLARE cJSON_GetArrayItem function 170
+DECLARE cJSON_GetObjectItem function 172
+DECLARE cJSON_GetObjectItemCaseSensitive function 173
+DECLARE cJSON_HasObjectItem function 174
+DECLARE cJSON_GetErrorPtr function 176
+DECLARE cJSON_GetStringValue function 179
+DECLARE cJSON_GetNumberValue function 180
+DECLARE cJSON_IsInvalid function 183
+DECLARE cJSON_IsFalse function 184
+DECLARE cJSON_IsTrue function 185
+DECLARE cJSON_IsBool function 186
+DECLARE cJSON_IsNull function 187
+DECLARE cJSON_IsNumber function 188
+DECLARE cJSON_IsString function 189
+DECLARE cJSON_IsArray function 190
+DECLARE cJSON_IsObject function 191
+DECLARE cJSON_IsRaw function 192
+DECLARE cJSON_CreateNull function 195
+DECLARE cJSON_CreateTrue function 196
+DECLARE cJSON_CreateFalse function 197
+DECLARE cJSON_CreateBool function 198
+DECLARE cJSON_CreateNumber function 199
+DECLARE cJSON_CreateString function 200
+DECLARE cJSON_CreateRaw function 202
+DECLARE cJSON_CreateArray function 203
+DECLARE cJSON_CreateObject function 204
+DECLARE cJSON_CreateStringReference function 208
+DECLARE cJSON_CreateObjectReference function 211
+DECLARE cJSON_CreateArrayReference function 212
+DECLARE cJSON_CreateIntArray function 216
+DECLARE cJSON_CreateFloatArray function 217
+DECLARE cJSON_CreateDoubleArray function 218
+DECLARE cJSON_CreateStringArray function 219
+DECLARE cJSON_AddItemToArray function 222
+DECLARE cJSON_AddItemToObject function 223
+DECLARE cJSON_AddItemToObjectCS function 227
+DECLARE cJSON_AddItemReferenceToArray function 229
+DECLARE cJSON_AddItemReferenceToObject function 230
+DECLARE cJSON_DetachItemViaPointer function 233
+DECLARE cJSON_DetachItemFromArray function 234
+DECLARE cJSON_DeleteItemFromArray function 235
+DECLARE cJSON_DetachItemFromObject function 236
+DECLARE cJSON_DetachItemFromObjectCaseSensitive function 237
+DECLARE cJSON_DeleteItemFromObject function 238
+DECLARE cJSON_DeleteItemFromObjectCaseSensitive function 239
+DECLARE cJSON_InsertItemInArray function 242
+DECLARE cJSON_ReplaceItemViaPointer function 243
+DECLARE cJSON_ReplaceItemInArray function 244
+DECLARE cJSON_ReplaceItemInObject function 245
+DECLARE cJSON_ReplaceItemInObjectCaseSensitive function 246
+DECLARE cJSON_Duplicate function 249
+DECLARE cJSON_Compare function 255
+DECLARE cJSON_Minify function 260
+DECLARE cJSON_AddNullToObject function 264
+DECLARE cJSON_AddTrueToObject function 265
+DECLARE cJSON_AddFalseToObject function 266
+DECLARE cJSON_AddBoolToObject function 267
+DECLARE cJSON_AddNumberToObject function 268
+DECLARE cJSON_AddStringToObject function 269
+DECLARE cJSON_AddRawToObject function 270
+DECLARE cJSON_AddObjectToObject function 271
+DECLARE cJSON_AddArrayToObject function 272
+DECLARE cJSON_SetNumberHelper function 277
+DECLARE cJSON_SetValuestring function 280
+DECLARE cJSON_malloc function 293
+DECLARE cJSON_free function 294
+DECLARE cJSONUtils_GetPointer function 34
+DECLARE cJSONUtils_GetPointerCaseSensitive function 35
+DECLARE cJSONUtils_GeneratePatches function 39
+DECLARE cJSONUtils_GeneratePatchesCaseSensitive function 40
+DECLARE cJSONUtils_AddPatchToArray function 42
+DECLARE cJSONUtils_ApplyPatches function 44
+DECLARE cJSONUtils_ApplyPatchesCaseSensitive function 45
+DECLARE cJSONUtils_MergePatch function 70
+DECLARE cJSONUtils_MergePatchCaseSensitive function 71
+DECLARE cJSONUtils_GenerateMergePatch function 74
+DECLARE cJSONUtils_GenerateMergePatchCaseSensitive function 75
+DECLARE cJSONUtils_FindPointerFromObjectTo function 78
+DECLARE cJSONUtils_SortObject function 81
+DECLARE cJSONUtils_SortObjectCaseSensitive function 82
+DECLARE cJSONUtils_strdup function 66
+DECLARE string unsigned_char* 66
+DECLARE length size_t 68
+DECLARE copy unsigned_char* 69
+LOOKUP length 71
+LOOKUP strlen 71
+LOOKUP string 71
+LOOKUP copy 72
+LOOKUP cJSON_malloc 72
+LOOKUP length 72
+LOOKUP copy 73
+LOOKUP memcpy 77
+LOOKUP copy 77
+LOOKUP string 77
+LOOKUP length 77
+LOOKUP copy 79
+DECLARE compare_strings function 83
+DECLARE string1 unsigned_char* 83
+DECLARE string2 unsigned_char* 83
+DECLARE case_sensitive cJSON_bool 83
+LOOKUP string1 85
+LOOKUP string2 85
+LOOKUP string1 90
+LOOKUP string2 90
+LOOKUP case_sensitive 95
+LOOKUP strcmp 97
+LOOKUP string1 97
+LOOKUP string2 97
+LOOKUP tolower 100
+LOOKUP string1 100
+LOOKUP tolower 100
+LOOKUP string2 100
+LOOKUP string1 100
+LOOKUP string2 100
+LOOKUP string1 102
+LOOKUP tolower 108
+LOOKUP string1 108
+LOOKUP tolower 108
+LOOKUP string2 108
+DECLARE compare_double function 112
+DECLARE a double 112
+DECLARE b double 112
+DECLARE maxVal double 114
+LOOKUP fabs 114
+LOOKUP a 114
+LOOKUP fabs 114
+LOOKUP b 114
+LOOKUP fabs 114
+LOOKUP a 114
+LOOKUP fabs 114
+LOOKUP b 114
+LOOKUP fabs 115
+LOOKUP a 115
+LOOKUP b 115
+LOOKUP maxVal 115
+LOOKUP DBL_EPSILON 115
+DECLARE compare_pointers function 120
+DECLARE name unsigned_char* 120
+DECLARE pointer unsigned_char* 120
+DECLARE case_sensitive cJSON_bool 120
+LOOKUP name 122
+LOOKUP pointer 122
+LOOKUP name 127
+LOOKUP pointer 127
+LOOKUP pointer 127
+LOOKUP name 127
+LOOKUP pointer 127
+LOOKUP pointer 129
+LOOKUP pointer 132
+LOOKUP name 132
+LOOKUP pointer 132
+LOOKUP name 132
+LOOKUP pointer 139
+LOOKUP case_sensitive 142
+LOOKUP tolower 142
+LOOKUP name 142
+LOOKUP tolower 142
+LOOKUP pointer 142
+LOOKUP case_sensitive 142
+LOOKUP name 142
+LOOKUP pointer 142
+LOOKUP pointer 147
+LOOKUP pointer 147
+LOOKUP name 147
+DECLARE pointer_encoded_length function 157
+DECLARE string unsigned_char* 157
+DECLARE length size_t 159
+LOOKUP length 160
+LOOKUP string 160
+LOOKUP string 160
+LOOKUP length 160
+LOOKUP string 163
+LOOKUP string 163
+LOOKUP length 165
+LOOKUP length 169
+DECLARE encode_string_as_pointer function 173
+DECLARE destination unsigned_char* 173
+DECLARE source unsigned_char* 173
+LOOKUP source 175
+LOOKUP source 175
+LOOKUP destination 175
+LOOKUP source 177
+LOOKUP destination 179
+LOOKUP destination 180
+LOOKUP destination 181
+LOOKUP source 183
+LOOKUP destination 185
+LOOKUP destination 186
+LOOKUP destination 187
+LOOKUP destination 191
+LOOKUP source 191
+LOOKUP destination 195
+DECLARE cJSONUtils_FindPointerFromObjectTo function 198
+DECLARE object cJSON* 198
+DECLARE target cJSON* 198
+DECLARE child_index size_t 200
+DECLARE current_child cJSON* 201
+LOOKUP object 203
+LOOKUP target 203
+LOOKUP object 208
+LOOKUP target 208
+LOOKUP cJSONUtils_strdup 211
+LOOKUP current_child 215
+LOOKUP object 215
+LOOKUP current_child 215
+LOOKUP current_child 215
+LOOKUP current_child 215
+LOOKUP child_index 215
+DECLARE target_pointer unsigned_char* 217
+LOOKUP cJSONUtils_FindPointerFromObjectTo 217
+LOOKUP current_child 217
+LOOKUP target 217
+LOOKUP target_pointer 219
+LOOKUP cJSON_IsArray 221
+LOOKUP object 221
+DECLARE full_pointer unsigned_char* 224
+LOOKUP cJSON_malloc 224
+LOOKUP strlen 224
+LOOKUP target_pointer 224
+LOOKUP child_index 228
+LOOKUP cJSON_free 230
+LOOKUP target_pointer 230
+LOOKUP cJSON_free 231
+LOOKUP full_pointer 231
+LOOKUP sprintf 234
+LOOKUP full_pointer 234
+LOOKUP child_index 234
+LOOKUP target_pointer 234
+LOOKUP cJSON_free 235
+LOOKUP target_pointer 235
+LOOKUP full_pointer 237
+LOOKUP cJSON_IsObject 240
+LOOKUP object 240
+DECLARE full_pointer unsigned_char* 242
+LOOKUP cJSON_malloc 242
+LOOKUP strlen 242
+LOOKUP target_pointer 242
+LOOKUP pointer_encoded_length 242
+LOOKUP current_child 242
+LOOKUP full_pointer 243
+LOOKUP encode_string_as_pointer 244
+LOOKUP full_pointer 244
+LOOKUP current_child 244
+LOOKUP strcat 245
+LOOKUP full_pointer 245
+LOOKUP target_pointer 245
+LOOKUP cJSON_free 246
+LOOKUP target_pointer 246
+LOOKUP full_pointer 248
+LOOKUP cJSON_free 252
+LOOKUP target_pointer 252
+DECLARE get_array_item function 262
+DECLARE array cJSON* 262
+DECLARE item size_t 262
+DECLARE child cJSON* 264
+LOOKUP array 264
+LOOKUP array 264
+LOOKUP child 265
+LOOKUP item 265
+LOOKUP item 267
+LOOKUP child 268
+LOOKUP child 268
+LOOKUP child 271
+DECLARE decode_array_index_from_pointer function 274
+DECLARE pointer unsigned_char* 274
+DECLARE index size_t* 274
+DECLARE parsed_index size_t 276
+DECLARE position size_t 277
+LOOKUP pointer 279
+LOOKUP pointer 279
+LOOKUP pointer 279
+LOOKUP position 285
+LOOKUP pointer 285
+LOOKUP position 285
+LOOKUP pointer 285
+LOOKUP position 285
+LOOKUP parsed_index 287
+LOOKUP parsed_index 287
+LOOKUP pointer 287
+LOOKUP position 287
+LOOKUP pointer 291
+LOOKUP position 291
+LOOKUP pointer 291
+LOOKUP position 291
+LOOKUP index 296
+LOOKUP parsed_index 296
+DECLARE get_item_from_pointer function 301
+DECLARE object cJSON* 301
+DECLARE pointer char* 301
+DECLARE case_sensitive cJSON_bool 301
+DECLARE current_element cJSON* 303
+LOOKUP object 303
+LOOKUP pointer 305
+LOOKUP pointer 311
+LOOKUP current_element 311
+LOOKUP pointer 313
+LOOKUP cJSON_IsArray 314
+LOOKUP current_element 314
+DECLARE index size_t 316
+LOOKUP decode_array_index_from_pointer 317
+LOOKUP pointer 317
+LOOKUP index 317
+LOOKUP current_element 322
+LOOKUP get_array_item 322
+LOOKUP current_element 322
+LOOKUP index 322
+LOOKUP cJSON_IsObject 324
+LOOKUP current_element 324
+LOOKUP current_element 326
+LOOKUP current_element 326
+LOOKUP current_element 328
+LOOKUP compare_pointers 328
+LOOKUP current_element 328
+LOOKUP pointer 328
+LOOKUP case_sensitive 328
+LOOKUP current_element 330
+LOOKUP current_element 330
+LOOKUP pointer 339
+LOOKUP pointer 339
+LOOKUP pointer 341
+LOOKUP current_element 345
+DECLARE cJSONUtils_GetPointer function 348
+DECLARE object cJSON* 348
+DECLARE pointer char* 348
+LOOKUP get_item_from_pointer 350
+LOOKUP object 350
+LOOKUP pointer 350
+DECLARE cJSONUtils_GetPointerCaseSensitive function 353
+DECLARE object cJSON* 353
+DECLARE pointer char* 353
+LOOKUP get_item_from_pointer 355
+LOOKUP object 355
+LOOKUP pointer 355
+DECLARE decode_pointer_inplace function 359
+DECLARE string unsigned_char* 359
+DECLARE decoded_string unsigned_char* 361
+LOOKUP string 361
+LOOKUP string 363
+LOOKUP string 367
+LOOKUP decoded_string 367
+LOOKUP string 367
+LOOKUP string 369
+LOOKUP string 371
+LOOKUP decoded_string 373
+LOOKUP string 375
+LOOKUP decoded_string 377
+LOOKUP string 385
+LOOKUP decoded_string 389
+DECLARE detach_item_from_array function 393
+DECLARE array cJSON* 393
+DECLARE which size_t 393
+DECLARE c cJSON* 395
+LOOKUP array 395
+LOOKUP c 396
+LOOKUP which 396
+LOOKUP c 398
+LOOKUP c 398
+LOOKUP which 399
+LOOKUP c 401
+LOOKUP c 406
+LOOKUP array 406
+LOOKUP c 409
+LOOKUP c 409
+LOOKUP c 411
+LOOKUP c 413
+LOOKUP c 413
+LOOKUP c 415
+LOOKUP array 415
+LOOKUP array 417
+LOOKUP c 417
+LOOKUP c 419
+LOOKUP array 421
+LOOKUP c 421
+LOOKUP c 424
+LOOKUP c 424
+LOOKUP c 426
+DECLARE detach_path function 430
+DECLARE object cJSON* 430
+DECLARE path unsigned_char* 430
+DECLARE case_sensitive cJSON_bool 430
+DECLARE parent_pointer unsigned_char* 432
+DECLARE child_pointer unsigned_char* 433
+DECLARE parent cJSON* 434
+DECLARE detached_item cJSON* 435
+LOOKUP parent_pointer 438
+LOOKUP cJSONUtils_strdup 438
+LOOKUP path 438
+LOOKUP parent_pointer 439
+LOOKUP child_pointer 443
+LOOKUP strrchr 443
+LOOKUP parent_pointer 443
+LOOKUP child_pointer 444
+LOOKUP child_pointer 449
+LOOKUP child_pointer 450
+LOOKUP parent 452
+LOOKUP get_item_from_pointer 452
+LOOKUP object 452
+LOOKUP parent_pointer 452
+LOOKUP case_sensitive 452
+LOOKUP decode_pointer_inplace 453
+LOOKUP child_pointer 453
+LOOKUP cJSON_IsArray 455
+LOOKUP parent 455
+DECLARE index size_t 457
+LOOKUP decode_array_index_from_pointer 458
+LOOKUP child_pointer 458
+LOOKUP index 458
+LOOKUP detached_item 462
+LOOKUP detach_item_from_array 462
+LOOKUP parent 462
+LOOKUP index 462
+LOOKUP cJSON_IsObject 464
+LOOKUP parent 464
+LOOKUP detached_item 466
+LOOKUP cJSON_DetachItemFromObject 466
+LOOKUP parent 466
+LOOKUP child_pointer 466
+LOOKUP parent_pointer 475
+LOOKUP cJSON_free 477
+LOOKUP parent_pointer 477
+LOOKUP detached_item 480
+DECLARE sort_list function 484
+DECLARE list cJSON* 484
+DECLARE case_sensitive cJSON_bool 484
+DECLARE first cJSON* 486
+LOOKUP list 486
+DECLARE second cJSON* 487
+LOOKUP list 487
+DECLARE current_item cJSON* 488
+LOOKUP list 488
+DECLARE result cJSON* 489
+LOOKUP list 489
+DECLARE result_tail cJSON* 490
+LOOKUP list 492
+LOOKUP list 492
+LOOKUP result 495
+LOOKUP current_item 498
+LOOKUP current_item 498
+LOOKUP compare_strings 498
+LOOKUP current_item 498
+LOOKUP current_item 498
+LOOKUP case_sensitive 498
+LOOKUP current_item 501
+LOOKUP current_item 501
+LOOKUP current_item 503
+LOOKUP current_item 503
+LOOKUP result 506
+LOOKUP current_item 510
+LOOKUP list 510
+LOOKUP current_item 511
+LOOKUP second 514
+LOOKUP second 514
+LOOKUP current_item 515
+LOOKUP current_item 515
+LOOKUP current_item 517
+LOOKUP current_item 519
+LOOKUP current_item 519
+LOOKUP second 522
+LOOKUP second 522
+LOOKUP second 525
+LOOKUP second 526
+LOOKUP first 530
+LOOKUP sort_list 530
+LOOKUP first 530
+LOOKUP case_sensitive 530
+LOOKUP second 531
+LOOKUP sort_list 531
+LOOKUP second 531
+LOOKUP case_sensitive 531
+LOOKUP result 532
+LOOKUP first 535
+LOOKUP second 535
+DECLARE smaller cJSON* 537
+LOOKUP compare_strings 538
+LOOKUP first 538
+LOOKUP second 538
+LOOKUP case_sensitive 538
+LOOKUP smaller 540
+LOOKUP first 540
+LOOKUP smaller 544
+LOOKUP second 544
+LOOKUP result 547
+LOOKUP result_tail 550
+LOOKUP smaller 550
+LOOKUP result 551
+LOOKUP smaller 551
+LOOKUP result_tail 556
+LOOKUP smaller 556
+LOOKUP smaller 557
+LOOKUP result_tail 557
+LOOKUP result_tail 558
+LOOKUP smaller 558
+LOOKUP first 561
+LOOKUP smaller 561
+LOOKUP first 563
+LOOKUP first 563
+LOOKUP second 567
+LOOKUP second 567
+LOOKUP first 571
+LOOKUP result 574
+LOOKUP first 576
+LOOKUP result_tail 578
+LOOKUP first 578
+LOOKUP first 579
+LOOKUP result_tail 579
+LOOKUP second 581
+LOOKUP result 584
+LOOKUP second 586
+LOOKUP result_tail 588
+LOOKUP second 588
+LOOKUP second 589
+LOOKUP result_tail 589
+LOOKUP result 592
+DECLARE sort_object function 595
+DECLARE object cJSON* 595
+DECLARE case_sensitive cJSON_bool 595
+LOOKUP object 597
+LOOKUP object 601
+LOOKUP sort_list 601
+LOOKUP object 601
+LOOKUP case_sensitive 601
+DECLARE compare_json function 604
+DECLARE a cJSON* 604
+DECLARE b cJSON* 604
+DECLARE case_sensitive cJSON_bool 604
+LOOKUP a 606
+LOOKUP b 606
+LOOKUP a 606
+LOOKUP b 606
+LOOKUP a 611
+LOOKUP a 615
+LOOKUP b 615
+LOOKUP compare_double 615
+LOOKUP a 615
+LOOKUP b 615
+LOOKUP strcmp 626
+LOOKUP a 626
+LOOKUP b 626
+LOOKUP a 636
+LOOKUP a 636
+LOOKUP b 636
+LOOKUP b 636
+LOOKUP a 636
+LOOKUP b 636
+LOOKUP a 636
+LOOKUP a 636
+LOOKUP b 636
+LOOKUP b 636
+DECLARE identical cJSON_bool 638
+LOOKUP compare_json 638
+LOOKUP a 638
+LOOKUP b 638
+LOOKUP case_sensitive 638
+LOOKUP identical 639
+LOOKUP a 646
+LOOKUP b 646
+LOOKUP sort_object 656
+LOOKUP a 656
+LOOKUP case_sensitive 656
+LOOKUP sort_object 657
+LOOKUP b 657
+LOOKUP case_sensitive 657
+LOOKUP a 658
+LOOKUP a 658
+LOOKUP b 658
+LOOKUP b 658
+LOOKUP a 658
+LOOKUP b 658
+LOOKUP a 658
+LOOKUP a 658
+LOOKUP b 658
+LOOKUP b 658
+DECLARE identical cJSON_bool 660
+LOOKUP compare_strings 662
+LOOKUP a 662
+LOOKUP b 662
+LOOKUP case_sensitive 662
+LOOKUP identical 667
+LOOKUP compare_json 667
+LOOKUP a 667
+LOOKUP b 667
+LOOKUP case_sensitive 667
+LOOKUP identical 668
+LOOKUP a 675
+LOOKUP b 675
+DECLARE insert_item_in_array function 693
+DECLARE array cJSON* 693
+DECLARE which size_t 693
+DECLARE newitem cJSON* 693
+DECLARE child cJSON* 695
+LOOKUP array 695
+LOOKUP child 696
+LOOKUP which 696
+LOOKUP child 698
+LOOKUP child 698
+LOOKUP which 699
+LOOKUP which 701
+LOOKUP child 706
+LOOKUP cJSON_AddItemToArray 708
+LOOKUP array 708
+LOOKUP newitem 708
+LOOKUP newitem 713
+LOOKUP child 713
+LOOKUP newitem 714
+LOOKUP child 714
+LOOKUP child 715
+LOOKUP newitem 715
+LOOKUP child 718
+LOOKUP array 718
+LOOKUP array 720
+LOOKUP newitem 720
+LOOKUP newitem 724
+LOOKUP newitem 724
+DECLARE get_object_item function 730
+DECLARE object cJSON* 730
+DECLARE name char* 730
+DECLARE case_sensitive cJSON_bool 730
+LOOKUP case_sensitive 732
+LOOKUP cJSON_GetObjectItemCaseSensitive 734
+LOOKUP object 734
+LOOKUP name 734
+LOOKUP cJSON_GetObjectItem 737
+LOOKUP object 737
+LOOKUP name 737
+DECLARE INVALID enum_constant 740
+DECLARE ADD enum_constant 740
+DECLARE REMOVE enum_constant 740
+DECLARE REPLACE enum_constant 740
+DECLARE MOVE enum_constant 740
+DECLARE COPY enum_constant 740
+DECLARE TEST enum_constant 740
+DECLARE decode_patch_operation function 742
+DECLARE patch cJSON* 742
+DECLARE case_sensitive cJSON_bool 742
+DECLARE operation cJSON* 744
+LOOKUP get_object_item 744
+LOOKUP patch 744
+LOOKUP case_sensitive 744
+LOOKUP cJSON_IsString 745
+LOOKUP operation 745
+LOOKUP INVALID 747
+LOOKUP strcmp 750
+LOOKUP operation 750
+LOOKUP ADD 752
+LOOKUP strcmp 755
+LOOKUP operation 755
+LOOKUP REMOVE 757
+LOOKUP strcmp 760
+LOOKUP operation 760
+LOOKUP REPLACE 762
+LOOKUP strcmp 765
+LOOKUP operation 765
+LOOKUP MOVE 767
+LOOKUP strcmp 770
+LOOKUP operation 770
+LOOKUP COPY 772
+LOOKUP strcmp 775
+LOOKUP operation 775
+LOOKUP TEST 777
+LOOKUP INVALID 780
+DECLARE overwrite_item function 784
+DECLARE root cJSON* 784
+DECLARE replacement cJSON 784
+LOOKUP root 786
+LOOKUP root 791
+LOOKUP cJSON_free 793
+LOOKUP root 793
+LOOKUP root 795
+LOOKUP cJSON_free 797
+LOOKUP root 797
+LOOKUP root 799
+LOOKUP cJSON_Delete 801
+LOOKUP root 801
+LOOKUP memcpy 804
+LOOKUP root 804
+LOOKUP replacement 804
+DECLARE apply_patch function 807
+DECLARE object cJSON* 807
+DECLARE patch cJSON* 807
+DECLARE case_sensitive cJSON_bool 807
+DECLARE path cJSON* 809
+DECLARE value cJSON* 810
+DECLARE parent cJSON* 811
+DECLARE opcode enum_patch_operation 812
+LOOKUP INVALID 812
+DECLARE parent_pointer unsigned_char* 813
+DECLARE child_pointer unsigned_char* 814
+DECLARE status int 815
+LOOKUP path 817
+LOOKUP get_object_item 817
+LOOKUP patch 817
+LOOKUP case_sensitive 817
+LOOKUP cJSON_IsString 818
+LOOKUP path 818
+LOOKUP status 821
+LOOKUP opcode 825
+LOOKUP decode_patch_operation 825
+LOOKUP patch 825
+LOOKUP case_sensitive 825
+LOOKUP opcode 826
+LOOKUP INVALID 826
+LOOKUP status 828
+LOOKUP opcode 831
+LOOKUP TEST 831
+LOOKUP status 834
+LOOKUP compare_json 834
+LOOKUP get_item_from_pointer 834
+LOOKUP object 834
+LOOKUP path 834
+LOOKUP case_sensitive 834
+LOOKUP get_object_item 834
+LOOKUP patch 834
+LOOKUP case_sensitive 834
+LOOKUP case_sensitive 834
+LOOKUP path 839
+LOOKUP opcode 841
+LOOKUP REMOVE 841
+DECLARE invalid cJSON 843
+LOOKUP overwrite_item 845
+LOOKUP object 845
+LOOKUP invalid 845
+LOOKUP status 847
+LOOKUP opcode 851
+LOOKUP REPLACE 851
+LOOKUP opcode 851
+LOOKUP ADD 851
+LOOKUP value 853
+LOOKUP get_object_item 853
+LOOKUP patch 853
+LOOKUP case_sensitive 853
+LOOKUP value 854
+LOOKUP status 857
+LOOKUP value 861
+LOOKUP cJSON_Duplicate 861
+LOOKUP value 861
+LOOKUP value 862
+LOOKUP status 865
+LOOKUP overwrite_item 869
+LOOKUP object 869
+LOOKUP value 869
+LOOKUP cJSON_free 872
+LOOKUP value 872
+LOOKUP value 873
+LOOKUP object 876
+LOOKUP cJSON_free 878
+LOOKUP object 878
+LOOKUP object 879
+LOOKUP status 882
+LOOKUP opcode 887
+LOOKUP REMOVE 887
+LOOKUP opcode 887
+LOOKUP REPLACE 887
+DECLARE old_item cJSON* 890
+LOOKUP detach_path 890
+LOOKUP object 890
+LOOKUP path 890
+LOOKUP case_sensitive 890
+LOOKUP old_item 891
+LOOKUP status 893
+LOOKUP cJSON_Delete 896
+LOOKUP old_item 896
+LOOKUP opcode 897
+LOOKUP REMOVE 897
+LOOKUP status 900
+LOOKUP opcode 906
+LOOKUP MOVE 906
+LOOKUP opcode 906
+LOOKUP COPY 906
+DECLARE from cJSON* 908
+LOOKUP get_object_item 908
+LOOKUP patch 908
+LOOKUP case_sensitive 908
+LOOKUP from 909
+LOOKUP status 912
+LOOKUP opcode 916
+LOOKUP MOVE 916
+LOOKUP value 918
+LOOKUP detach_path 918
+LOOKUP object 918
+LOOKUP from 918
+LOOKUP case_sensitive 918
+LOOKUP opcode 920
+LOOKUP COPY 920
+LOOKUP value 922
+LOOKUP get_item_from_pointer 922
+LOOKUP object 922
+LOOKUP from 922
+LOOKUP case_sensitive 922
+LOOKUP value 924
+LOOKUP status 927
+LOOKUP opcode 930
+LOOKUP COPY 930
+LOOKUP value 932
+LOOKUP cJSON_Duplicate 932
+LOOKUP value 932
+LOOKUP value 934
+LOOKUP status 937
+LOOKUP value 943
+LOOKUP get_object_item 943
+LOOKUP patch 943
+LOOKUP case_sensitive 943
+LOOKUP value 944
+LOOKUP status 947
+LOOKUP value 950
+LOOKUP cJSON_Duplicate 950
+LOOKUP value 950
+LOOKUP value 951
+LOOKUP status 954
+LOOKUP parent_pointer 962
+LOOKUP cJSONUtils_strdup 962
+LOOKUP path 962
+LOOKUP parent_pointer 963
+LOOKUP child_pointer 964
+LOOKUP strrchr 964
+LOOKUP parent_pointer 964
+LOOKUP child_pointer 966
+LOOKUP child_pointer 968
+LOOKUP child_pointer 969
+LOOKUP parent 971
+LOOKUP get_item_from_pointer 971
+LOOKUP object 971
+LOOKUP parent_pointer 971
+LOOKUP case_sensitive 971
+LOOKUP decode_pointer_inplace 972
+LOOKUP child_pointer 972
+LOOKUP parent 975
+LOOKUP child_pointer 975
+LOOKUP status 978
+LOOKUP cJSON_IsArray 981
+LOOKUP parent 981
+LOOKUP strcmp 983
+LOOKUP child_pointer 983
+LOOKUP cJSON_AddItemToArray 985
+LOOKUP parent 985
+LOOKUP value 985
+LOOKUP value 986
+DECLARE index size_t 990
+LOOKUP decode_array_index_from_pointer 991
+LOOKUP child_pointer 991
+LOOKUP index 991
+LOOKUP status 993
+LOOKUP insert_item_in_array 997
+LOOKUP parent 997
+LOOKUP index 997
+LOOKUP value 997
+LOOKUP status 999
+LOOKUP value 1002
+LOOKUP cJSON_IsObject 1005
+LOOKUP parent 1005
+LOOKUP case_sensitive 1007
+LOOKUP cJSON_DeleteItemFromObjectCaseSensitive 1009
+LOOKUP parent 1009
+LOOKUP child_pointer 1009
+LOOKUP cJSON_DeleteItemFromObject 1013
+LOOKUP parent 1013
+LOOKUP child_pointer 1013
+LOOKUP cJSON_AddItemToObject 1015
+LOOKUP parent 1015
+LOOKUP child_pointer 1015
+LOOKUP value 1015
+LOOKUP value 1016
+LOOKUP status 1021
+LOOKUP value 1026
+LOOKUP cJSON_Delete 1028
+LOOKUP value 1028
+LOOKUP parent_pointer 1030
+LOOKUP cJSON_free 1032
+LOOKUP parent_pointer 1032
+LOOKUP status 1035
+DECLARE cJSONUtils_ApplyPatches function 1038
+DECLARE object cJSON* 1038
+DECLARE patches cJSON* 1038
+DECLARE current_patch cJSON* 1040
+DECLARE status int 1041
+LOOKUP cJSON_IsArray 1043
+LOOKUP patches 1043
+LOOKUP patches 1049
+LOOKUP current_patch 1051
+LOOKUP patches 1051
+LOOKUP current_patch 1054
+LOOKUP status 1056
+LOOKUP apply_patch 1056
+LOOKUP object 1056
+LOOKUP current_patch 1056
+LOOKUP status 1057
+LOOKUP status 1059
+LOOKUP current_patch 1061
+LOOKUP current_patch 1061
+DECLARE cJSONUtils_ApplyPatchesCaseSensitive function 1067
+DECLARE object cJSON* 1067
+DECLARE patches cJSON* 1067
+DECLARE current_patch cJSON* 1069
+DECLARE status int 1070
+LOOKUP cJSON_IsArray 1072
+LOOKUP patches 1072
+LOOKUP patches 1078
+LOOKUP current_patch 1080
+LOOKUP patches 1080
+LOOKUP current_patch 1083
+LOOKUP status 1085
+LOOKUP apply_patch 1085
+LOOKUP object 1085
+LOOKUP current_patch 1085
+LOOKUP status 1086
+LOOKUP status 1088
+LOOKUP current_patch 1090
+LOOKUP current_patch 1090
+DECLARE compose_patch function 1096
+DECLARE patches cJSON* 1096
+DECLARE operation unsigned_char* 1096
+DECLARE path unsigned_char* 1096
+DECLARE suffix unsigned_char* 1096
+DECLARE value cJSON* 1096
+DECLARE patch cJSON* 1098
+LOOKUP patches 1100
+LOOKUP operation 1100
+LOOKUP path 1100
+LOOKUP patch 1105
+LOOKUP cJSON_CreateObject 1105
+LOOKUP patch 1106
+LOOKUP cJSON_AddItemToObject 1110
+LOOKUP patch 1110
+LOOKUP cJSON_CreateString 1110
+LOOKUP operation 1110
+LOOKUP suffix 1112
+LOOKUP cJSON_AddItemToObject 1114
+LOOKUP patch 1114
+LOOKUP cJSON_CreateString 1114
+LOOKUP path 1114
+DECLARE suffix_length size_t 1118
+LOOKUP pointer_encoded_length 1118
+LOOKUP suffix 1118
+DECLARE path_length size_t 1119
+LOOKUP strlen 1119
+LOOKUP path 1119
+DECLARE full_path unsigned_char* 1120
+LOOKUP cJSON_malloc 1120
+LOOKUP path_length 1120
+LOOKUP suffix_length 1120
+LOOKUP sprintf 1122
+LOOKUP full_path 1122
+LOOKUP path 1122
+LOOKUP encode_string_as_pointer 1123
+LOOKUP full_path 1123
+LOOKUP path_length 1123
+LOOKUP suffix 1123
+LOOKUP cJSON_AddItemToObject 1125
+LOOKUP patch 1125
+LOOKUP cJSON_CreateString 1125
+LOOKUP full_path 1125
+LOOKUP cJSON_free 1126
+LOOKUP full_path 1126
+LOOKUP value 1129
+LOOKUP cJSON_AddItemToObject 1131
+LOOKUP patch 1131
+LOOKUP cJSON_Duplicate 1131
+LOOKUP value 1131
+LOOKUP cJSON_AddItemToArray 1133
+LOOKUP patches 1133
+LOOKUP patch 1133
+DECLARE cJSONUtils_AddPatchToArray function 1136
+DECLARE array cJSON* 1136
+DECLARE operation char* 1136
+DECLARE path char* 1136
+DECLARE value cJSON* 1136
+LOOKUP compose_patch 1138
+LOOKUP array 1138
+LOOKUP operation 1138
+LOOKUP path 1138
+LOOKUP value 1138
+DECLARE create_patches function 1141
+DECLARE patches cJSON* 1141
+DECLARE path unsigned_char* 1141
+DECLARE from cJSON* 1141
+DECLARE to cJSON* 1141
+DECLARE case_sensitive cJSON_bool 1141
+LOOKUP from 1143
+LOOKUP to 1143
+LOOKUP from 1148
+LOOKUP to 1148
+LOOKUP compose_patch 1150
+LOOKUP patches 1150
+LOOKUP path 1150
+LOOKUP to 1150
+LOOKUP from 1154
+LOOKUP from 1157
+LOOKUP to 1157
+LOOKUP compare_double 1157
+LOOKUP from 1157
+LOOKUP to 1157
+LOOKUP compose_patch 1159
+LOOKUP patches 1159
+LOOKUP path 1159
+LOOKUP to 1159
+LOOKUP strcmp 1164
+LOOKUP from 1164
+LOOKUP to 1164
+LOOKUP compose_patch 1166
+LOOKUP patches 1166
+LOOKUP path 1166
+LOOKUP to 1166
+DECLARE index size_t 1172
+DECLARE from_child cJSON* 1173
+LOOKUP from 1173
+DECLARE to_child cJSON* 1174
+LOOKUP to 1174
+DECLARE new_path unsigned_char* 1175
+LOOKUP cJSON_malloc 1175
+LOOKUP strlen 1175
+LOOKUP path 1175
+LOOKUP index 1178
+LOOKUP from_child 1178
+LOOKUP to_child 1178
+LOOKUP from_child 1178
+LOOKUP from_child 1178
+LOOKUP to_child 1178
+LOOKUP to_child 1178
+LOOKUP index 1178
+LOOKUP index 1183
+LOOKUP cJSON_free 1185
+LOOKUP new_path 1185
+LOOKUP sprintf 1188
+LOOKUP new_path 1188
+LOOKUP path 1188
+LOOKUP index 1188
+LOOKUP create_patches 1189
+LOOKUP patches 1189
+LOOKUP new_path 1189
+LOOKUP from_child 1189
+LOOKUP to_child 1189
+LOOKUP case_sensitive 1189
+LOOKUP from_child 1193
+LOOKUP from_child 1193
+LOOKUP from_child 1193
+LOOKUP index 1198
+LOOKUP cJSON_free 1200
+LOOKUP new_path 1200
+LOOKUP sprintf 1203
+LOOKUP new_path 1203
+LOOKUP index 1203
+LOOKUP compose_patch 1204
+LOOKUP patches 1204
+LOOKUP path 1204
+LOOKUP new_path 1204
+LOOKUP to_child 1207
+LOOKUP to_child 1207
+LOOKUP to_child 1207
+LOOKUP index 1207
+LOOKUP compose_patch 1209
+LOOKUP patches 1209
+LOOKUP path 1209
+LOOKUP to_child 1209
+LOOKUP cJSON_free 1211
+LOOKUP new_path 1211
+DECLARE from_child cJSON* 1217
+DECLARE to_child cJSON* 1218
+LOOKUP sort_object 1219
+LOOKUP from 1219
+LOOKUP case_sensitive 1219
+LOOKUP sort_object 1220
+LOOKUP to 1220
+LOOKUP case_sensitive 1220
+LOOKUP from_child 1222
+LOOKUP from 1222
+LOOKUP to_child 1223
+LOOKUP to 1223
+LOOKUP from_child 1225
+LOOKUP to_child 1225
+DECLARE diff int 1227
+LOOKUP from_child 1228
+LOOKUP diff 1230
+LOOKUP to_child 1232
+LOOKUP diff 1234
+LOOKUP diff 1238
+LOOKUP compare_strings 1238
+LOOKUP from_child 1238
+LOOKUP to_child 1238
+LOOKUP case_sensitive 1238
+LOOKUP diff 1241
+DECLARE path_length size_t 1244
+LOOKUP strlen 1244
+LOOKUP path 1244
+DECLARE from_child_name_length size_t 1245
+LOOKUP pointer_encoded_length 1245
+LOOKUP from_child 1245
+DECLARE new_path unsigned_char* 1246
+LOOKUP cJSON_malloc 1246
+LOOKUP path_length 1246
+LOOKUP from_child_name_length 1246
+LOOKUP sprintf 1248
+LOOKUP new_path 1248
+LOOKUP path 1248
+LOOKUP encode_string_as_pointer 1249
+LOOKUP new_path 1249
+LOOKUP path_length 1249
+LOOKUP from_child 1249
+LOOKUP create_patches 1252
+LOOKUP patches 1252
+LOOKUP new_path 1252
+LOOKUP from_child 1252
+LOOKUP to_child 1252
+LOOKUP case_sensitive 1252
+LOOKUP cJSON_free 1253
+LOOKUP new_path 1253
+LOOKUP from_child 1255
+LOOKUP from_child 1255
+LOOKUP to_child 1256
+LOOKUP to_child 1256
+LOOKUP diff 1258
+LOOKUP compose_patch 1261
+LOOKUP patches 1261
+LOOKUP path 1261
+LOOKUP from_child 1261
+LOOKUP from_child 1263
+LOOKUP from_child 1263
+LOOKUP compose_patch 1268
+LOOKUP patches 1268
+LOOKUP path 1268
+LOOKUP to_child 1268
+LOOKUP to_child 1268
+LOOKUP to_child 1270
+LOOKUP to_child 1270
+DECLARE cJSONUtils_GeneratePatches function 1281
+DECLARE from cJSON* 1281
+DECLARE to cJSON* 1281
+DECLARE patches cJSON* 1283
+LOOKUP from 1285
+LOOKUP to 1285
+LOOKUP patches 1290
+LOOKUP cJSON_CreateArray 1290
+LOOKUP create_patches 1291
+LOOKUP patches 1291
+LOOKUP from 1291
+LOOKUP to 1291
+LOOKUP patches 1293
+DECLARE cJSONUtils_GeneratePatchesCaseSensitive function 1296
+DECLARE from cJSON* 1296
+DECLARE to cJSON* 1296
+DECLARE patches cJSON* 1298
+LOOKUP from 1300
+LOOKUP to 1300
+LOOKUP patches 1305
+LOOKUP cJSON_CreateArray 1305
+LOOKUP create_patches 1306
+LOOKUP patches 1306
+LOOKUP from 1306
+LOOKUP to 1306
+LOOKUP patches 1308
+DECLARE cJSONUtils_SortObject function 1311
+DECLARE object cJSON* 1311
+LOOKUP sort_object 1313
+LOOKUP object 1313
+DECLARE cJSONUtils_SortObjectCaseSensitive function 1316
+DECLARE object cJSON* 1316
+LOOKUP sort_object 1318
+LOOKUP object 1318
+DECLARE merge_patch function 1321
+DECLARE target cJSON* 1321
+DECLARE patch cJSON* 1321
+DECLARE case_sensitive cJSON_bool 1321
+DECLARE patch_child cJSON* 1323
+LOOKUP cJSON_IsObject 1325
+LOOKUP patch 1325
+LOOKUP cJSON_Delete 1328
+LOOKUP target 1328
+LOOKUP cJSON_Duplicate 1329
+LOOKUP patch 1329
+LOOKUP cJSON_IsObject 1332
+LOOKUP target 1332
+LOOKUP cJSON_Delete 1334
+LOOKUP target 1334
+LOOKUP target 1335
+LOOKUP cJSON_CreateObject 1335
+LOOKUP patch_child 1338
+LOOKUP patch 1338
+LOOKUP patch_child 1339
+LOOKUP cJSON_IsNull 1341
+LOOKUP patch_child 1341
+LOOKUP case_sensitive 1344
+LOOKUP cJSON_DeleteItemFromObjectCaseSensitive 1346
+LOOKUP target 1346
+LOOKUP patch_child 1346
+LOOKUP cJSON_DeleteItemFromObject 1350
+LOOKUP target 1350
+LOOKUP patch_child 1350
+DECLARE replace_me cJSON* 1355
+DECLARE replacement cJSON* 1356
+LOOKUP case_sensitive 1358
+LOOKUP replace_me 1360
+LOOKUP cJSON_DetachItemFromObjectCaseSensitive 1360
+LOOKUP target 1360
+LOOKUP patch_child 1360
+LOOKUP replace_me 1364
+LOOKUP cJSON_DetachItemFromObject 1364
+LOOKUP target 1364
+LOOKUP patch_child 1364
+LOOKUP replacement 1367
+LOOKUP merge_patch 1367
+LOOKUP replace_me 1367
+LOOKUP patch_child 1367
+LOOKUP case_sensitive 1367
+LOOKUP replacement 1368
+LOOKUP cJSON_Delete 1370
+LOOKUP target 1370
+LOOKUP cJSON_AddItemToObject 1374
+LOOKUP target 1374
+LOOKUP patch_child 1374
+LOOKUP replacement 1374
+LOOKUP patch_child 1376
+LOOKUP patch_child 1376
+LOOKUP target 1378
+DECLARE cJSONUtils_MergePatch function 1381
+DECLARE target cJSON* 1381
+DECLARE patch cJSON* 1381
+LOOKUP merge_patch 1383
+LOOKUP target 1383
+LOOKUP patch 1383
+DECLARE cJSONUtils_MergePatchCaseSensitive function 1386
+DECLARE target cJSON* 1386
+DECLARE patch cJSON* 1386
+LOOKUP merge_patch 1388
+LOOKUP target 1388
+LOOKUP patch 1388
+DECLARE generate_merge_patch function 1391
+DECLARE from cJSON* 1391
+DECLARE to cJSON* 1391
+DECLARE case_sensitive cJSON_bool 1391
+DECLARE from_child cJSON* 1393
+DECLARE to_child cJSON* 1394
+DECLARE patch cJSON* 1395
+LOOKUP to 1396
+LOOKUP cJSON_CreateNull 1399
+LOOKUP cJSON_IsObject 1401
+LOOKUP to 1401
+LOOKUP cJSON_IsObject 1401
+LOOKUP from 1401
+LOOKUP cJSON_Duplicate 1403
+LOOKUP to 1403
+LOOKUP sort_object 1406
+LOOKUP from 1406
+LOOKUP case_sensitive 1406
+LOOKUP sort_object 1407
+LOOKUP to 1407
+LOOKUP case_sensitive 1407
+LOOKUP from_child 1409
+LOOKUP from 1409
+LOOKUP to_child 1410
+LOOKUP to 1410
+LOOKUP patch 1411
+LOOKUP cJSON_CreateObject 1411
+LOOKUP patch 1412
+LOOKUP from_child 1416
+LOOKUP to_child 1416
+DECLARE diff int 1418
+LOOKUP from_child 1419
+LOOKUP to_child 1421
+LOOKUP diff 1423
+LOOKUP strcmp 1423
+LOOKUP from_child 1423
+LOOKUP to_child 1423
+LOOKUP diff 1427
+LOOKUP diff 1432
+LOOKUP diff 1435
+LOOKUP cJSON_AddItemToObject 1438
+LOOKUP patch 1438
+LOOKUP from_child 1438
+LOOKUP cJSON_CreateNull 1438
+LOOKUP from_child 1440
+LOOKUP from_child 1440
+LOOKUP diff 1442
+LOOKUP cJSON_AddItemToObject 1445
+LOOKUP patch 1445
+LOOKUP to_child 1445
+LOOKUP cJSON_Duplicate 1445
+LOOKUP to_child 1445
+LOOKUP to_child 1447
+LOOKUP to_child 1447
+LOOKUP compare_json 1452
+LOOKUP from_child 1452
+LOOKUP to_child 1452
+LOOKUP case_sensitive 1452
+LOOKUP cJSON_AddItemToObject 1455
+LOOKUP patch 1455
+LOOKUP to_child 1455
+LOOKUP cJSONUtils_GenerateMergePatch 1455
+LOOKUP from_child 1455
+LOOKUP to_child 1455
+LOOKUP from_child 1459
+LOOKUP from_child 1459
+LOOKUP to_child 1460
+LOOKUP to_child 1460
+LOOKUP patch 1463
+LOOKUP cJSON_Delete 1466
+LOOKUP patch 1466
+LOOKUP patch 1470
+DECLARE cJSONUtils_GenerateMergePatch function 1473
+DECLARE from cJSON* 1473
+DECLARE to cJSON* 1473
+LOOKUP generate_merge_patch 1475
+LOOKUP from 1475
+LOOKUP to 1475
+DECLARE cJSONUtils_GenerateMergePatchCaseSensitive function 1478
+DECLARE from cJSON* 1478
+DECLARE to cJSON* 1478
+LOOKUP generate_merge_patch 1480
+LOOKUP from 1480
+LOOKUP to 1480

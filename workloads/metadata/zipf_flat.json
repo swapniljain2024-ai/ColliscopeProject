@@ -1,0 +1,161 @@
+{
+ "kind": "synthetic",
+ "description": "Zipf(1.1) identifiers, single global scope, 80% lookups requested",
+ "generator": "workloads/generators/synthetic.py::generate",
+ "config": {
+  "n_ops": 50000,
+  "n_identifiers": 30000,
+  "distribution": "zipf",
+  "zipf_s": 1.1,
+  "nested": false,
+  "max_depth": 8,
+  "p_scope": 0.1,
+  "lookup_ratio": 0.8,
+  "shadow_prob": 0.0,
+  "miss_rate": 0.05,
+  "seed": 12
+ },
+ "seed": 12,
+ "requested_mix": {
+  "lookup_ratio_among_non_scope_ops": 0.8,
+  "p_scope": 0.0
+ },
+ "limitations": [
+  "Identifiers and scope structure are random; they do not come from real programs.",
+  "The generated operation mix can differ from the requested mix (see profile.proportions): a lookup needs a visible name and a declaration needs a name not yet declared in the scope."
+ ],
+ "name": "zipf_flat",
+ "trace_path": "workloads/traces/zipf_flat.trace",
+ "sha256": "6954d5e504f553ed03add3a769bafdeedb58ba137d17ec8288a442599d4a319a",
+ "bytes": 674082,
+ "profile": {
+  "operations": 50000,
+  "counts": {
+   "DECLARE": 7691,
+   "LOOKUP": 42309,
+   "ENTER_SCOPE": 0,
+   "EXIT_SCOPE": 0
+  },
+  "proportions": {
+   "DECLARE": 0.15382,
+   "LOOKUP": 0.84618,
+   "ENTER_SCOPE": 0.0,
+   "EXIT_SCOPE": 0.0
+  },
+  "distinct_identifiers": 7921,
+  "scopes_opened": 0,
+  "max_depth": 1,
+  "peak_live_symbols": 7691,
+  "shadowing_declarations": 0,
+  "names_declared_in_multiple_scopes": 0,
+  "max_scopes_for_one_name": 1,
+  "top_identifiers": [
+   [
+    "i",
+    7318
+   ],
+   [
+    "n",
+    3429
+   ],
+   [
+    "idx",
+    2287
+   ],
+   [
+    "tmp",
+    1507
+   ],
+   [
+    "buf",
+    1285
+   ],
+   [
+    "len",
+    1036
+   ],
+   [
+    "count",
+    855
+   ],
+   [
+    "node",
+    712
+   ],
+   [
+    "ptr",
+    675
+   ],
+   [
+    "value",
+    573
+   ],
+   [
+    "result",
+    541
+   ],
+   [
+    "state",
+    460
+   ],
+   [
+    "item",
+    438
+   ],
+   [
+    "ctx",
+    430
+   ],
+   [
+    "size",
+    383
+   ],
+   [
+    "offset",
+    373
+   ],
+   [
+    "name",
+    318
+   ],
+   [
+    "flags",
+    313
+   ],
+   [
+    "next",
+    274
+   ],
+   [
+    "data",
+    265
+   ],
+   [
+    "i_1",
+    262
+   ],
+   [
+    "count_1",
+    231
+   ],
+   [
+    "n_1",
+    229
+   ],
+   [
+    "tmp_1",
+    229
+   ],
+   [
+    "idx_1",
+    228
+   ]
+  ]
+ },
+ "validation": {
+  "reparsed_operation_count_matches": true,
+  "scope_enter_exit_balanced": true,
+  "status": "valid"
+ },
+ "generated_utc": "2026-10-30T12:54:35Z"
+}

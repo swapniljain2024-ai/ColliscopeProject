@@ -1,0 +1,161 @@
+{
+ "kind": "synthetic",
+ "description": "Depth sweep: maximum scope depth 4, 70% lookups requested",
+ "generator": "workloads/generators/synthetic.py::generate",
+ "config": {
+  "n_ops": 50000,
+  "n_identifiers": 3000,
+  "distribution": "uniform",
+  "zipf_s": 1.1,
+  "nested": true,
+  "max_depth": 4,
+  "p_scope": 0.15,
+  "lookup_ratio": 0.7,
+  "shadow_prob": 0.0,
+  "miss_rate": 0.05,
+  "seed": 31
+ },
+ "seed": 31,
+ "requested_mix": {
+  "lookup_ratio_among_non_scope_ops": 0.7,
+  "p_scope": 0.15
+ },
+ "limitations": [
+  "Identifiers and scope structure are random; they do not come from real programs.",
+  "The generated operation mix can differ from the requested mix (see profile.proportions): a lookup needs a visible name and a declaration needs a name not yet declared in the scope."
+ ],
+ "name": "depth_04",
+ "trace_path": "workloads/traces/depth_04.trace",
+ "sha256": "75324657990e1cd58ea9402644af00c5c145738e6546c083fd6de8381b7bdf4b",
+ "bytes": 790843,
+ "profile": {
+  "operations": 50001,
+  "counts": {
+   "DECLARE": 12887,
+   "LOOKUP": 29678,
+   "ENTER_SCOPE": 3718,
+   "EXIT_SCOPE": 3718
+  },
+  "proportions": {
+   "DECLARE": 0.25773484530309393,
+   "LOOKUP": 0.5935481290374193,
+   "ENTER_SCOPE": 0.0743585128297434,
+   "EXIT_SCOPE": 0.0743585128297434
+  },
+  "distinct_identifiers": 2988,
+  "scopes_opened": 3718,
+  "max_depth": 4,
+  "peak_live_symbols": 2194,
+  "shadowing_declarations": 4066,
+  "names_declared_in_multiple_scopes": 2824,
+  "max_scopes_for_one_name": 12,
+  "top_identifiers": [
+   [
+    "buf_116",
+    80
+   ],
+   [
+    "i_63",
+    76
+   ],
+   [
+    "value_68",
+    74
+   ],
+   [
+    "idx_59",
+    70
+   ],
+   [
+    "data_70",
+    68
+   ],
+   [
+    "result_77",
+    68
+   ],
+   [
+    "flags_135",
+    67
+   ],
+   [
+    "len_26",
+    67
+   ],
+   [
+    "i_18",
+    66
+   ],
+   [
+    "node_66",
+    66
+   ],
+   [
+    "name_145",
+    65
+   ],
+   [
+    "idx_96",
+    63
+   ],
+   [
+    "offset_82",
+    63
+   ],
+   [
+    "data_57",
+    62
+   ],
+   [
+    "len_93",
+    61
+   ],
+   [
+    "n_103",
+    61
+   ],
+   [
+    "next_26",
+    61
+   ],
+   [
+    "size_98",
+    61
+   ],
+   [
+    "item_21",
+    60
+   ],
+   [
+    "name_129",
+    60
+   ],
+   [
+    "data_10",
+    58
+   ],
+   [
+    "offset_134",
+    58
+   ],
+   [
+    "offset_58",
+    58
+   ],
+   [
+    "offset_86",
+    58
+   ],
+   [
+    "size_12",
+    58
+   ]
+  ]
+ },
+ "validation": {
+  "reparsed_operation_count_matches": true,
+  "scope_enter_exit_balanced": true,
+  "status": "valid"
+ },
+ "generated_utc": "2026-10-30T12:54:39Z"
+}

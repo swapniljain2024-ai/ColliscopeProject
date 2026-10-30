@@ -1,0 +1,161 @@
+{
+ "kind": "synthetic",
+ "description": "95% lookups requested, nested scopes (depth <= 6)",
+ "generator": "workloads/generators/synthetic.py::generate",
+ "config": {
+  "n_ops": 50000,
+  "n_identifiers": 5000,
+  "distribution": "uniform",
+  "zipf_s": 1.1,
+  "nested": true,
+  "max_depth": 6,
+  "p_scope": 0.05,
+  "lookup_ratio": 0.95,
+  "shadow_prob": 0.0,
+  "miss_rate": 0.05,
+  "seed": 15
+ },
+ "seed": 15,
+ "requested_mix": {
+  "lookup_ratio_among_non_scope_ops": 0.95,
+  "p_scope": 0.05
+ },
+ "limitations": [
+  "Identifiers and scope structure are random; they do not come from real programs.",
+  "The generated operation mix can differ from the requested mix (see profile.proportions): a lookup needs a visible name and a declaration needs a name not yet declared in the scope."
+ ],
+ "name": "read_heavy",
+ "trace_path": "workloads/traces/read_heavy.trace",
+ "sha256": "dc193960e8aaa3e45c17a7d1f91e371e1d1acf37bc20ec0772b064c3cf876380",
+ "bytes": 769836,
+ "profile": {
+  "operations": 50001,
+  "counts": {
+   "DECLARE": 2456,
+   "LOOKUP": 45095,
+   "ENTER_SCOPE": 1225,
+   "EXIT_SCOPE": 1225
+  },
+  "proportions": {
+   "DECLARE": 0.049119017619647605,
+   "LOOKUP": 0.9018819623607528,
+   "ENTER_SCOPE": 0.024499510009799805,
+   "EXIT_SCOPE": 0.024499510009799805
+  },
+  "distinct_identifiers": 3037,
+  "scopes_opened": 1225,
+  "max_depth": 6,
+  "peak_live_symbols": 228,
+  "shadowing_declarations": 45,
+  "names_declared_in_multiple_scopes": 426,
+  "max_scopes_for_one_name": 4,
+  "top_identifiers": [
+   [
+    "flags_14",
+    743
+   ],
+   [
+    "next_6",
+    660
+   ],
+   [
+    "idx_140",
+    659
+   ],
+   [
+    "idx_42",
+    621
+   ],
+   [
+    "item_227",
+    607
+   ],
+   [
+    "ptr_168",
+    605
+   ],
+   [
+    "state_78",
+    603
+   ],
+   [
+    "n_200",
+    561
+   ],
+   [
+    "result_30",
+    559
+   ],
+   [
+    "idx_241",
+    555
+   ],
+   [
+    "len_165",
+    543
+   ],
+   [
+    "result_191",
+    536
+   ],
+   [
+    "state_38",
+    534
+   ],
+   [
+    "result_129",
+    527
+   ],
+   [
+    "offset_226",
+    520
+   ],
+   [
+    "ctx_159",
+    484
+   ],
+   [
+    "len_158",
+    483
+   ],
+   [
+    "node_37",
+    483
+   ],
+   [
+    "tmp_60",
+    481
+   ],
+   [
+    "offset_166",
+    465
+   ],
+   [
+    "flags_189",
+    441
+   ],
+   [
+    "count_67",
+    429
+   ],
+   [
+    "len_160",
+    417
+   ],
+   [
+    "tmp_87",
+    403
+   ],
+   [
+    "i_42",
+    395
+   ]
+  ]
+ },
+ "validation": {
+  "reparsed_operation_count_matches": true,
+  "scope_enter_exit_balanced": true,
+  "status": "valid"
+ },
+ "generated_utc": "2026-10-30T12:54:36Z"
+}

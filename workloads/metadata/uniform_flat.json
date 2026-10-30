@@ -1,0 +1,161 @@
+{
+ "kind": "synthetic",
+ "description": "Uniform identifiers, single global scope, 80% lookups requested",
+ "generator": "workloads/generators/synthetic.py::generate",
+ "config": {
+  "n_ops": 50000,
+  "n_identifiers": 30000,
+  "distribution": "uniform",
+  "zipf_s": 1.1,
+  "nested": false,
+  "max_depth": 8,
+  "p_scope": 0.1,
+  "lookup_ratio": 0.8,
+  "shadow_prob": 0.0,
+  "miss_rate": 0.05,
+  "seed": 11
+ },
+ "seed": 11,
+ "requested_mix": {
+  "lookup_ratio_among_non_scope_ops": 0.8,
+  "p_scope": 0.0
+ },
+ "limitations": [
+  "Identifiers and scope structure are random; they do not come from real programs.",
+  "The generated operation mix can differ from the requested mix (see profile.proportions): a lookup needs a visible name and a declaration needs a name not yet declared in the scope."
+ ],
+ "name": "uniform_flat",
+ "trace_path": "workloads/traces/uniform_flat.trace",
+ "sha256": "d9048f180db81094aeca5d0cef78efe2aa70b4ae8a17656817c7b514ff3e2136",
+ "bytes": 853301,
+ "profile": {
+  "operations": 50000,
+  "counts": {
+   "DECLARE": 9975,
+   "LOOKUP": 40025,
+   "ENTER_SCOPE": 0,
+   "EXIT_SCOPE": 0
+  },
+  "proportions": {
+   "DECLARE": 0.1995,
+   "LOOKUP": 0.8005,
+   "ENTER_SCOPE": 0.0,
+   "EXIT_SCOPE": 0.0
+  },
+  "distinct_identifiers": 11306,
+  "scopes_opened": 0,
+  "max_depth": 1,
+  "peak_live_symbols": 9975,
+  "shadowing_declarations": 0,
+  "names_declared_in_multiple_scopes": 0,
+  "max_scopes_for_one_name": 1,
+  "top_identifiers": [
+   [
+    "tmp_217",
+    36
+   ],
+   [
+    "next_1279",
+    35
+   ],
+   [
+    "next_143",
+    35
+   ],
+   [
+    "count_1137",
+    33
+   ],
+   [
+    "offset_199",
+    33
+   ],
+   [
+    "result_453",
+    33
+   ],
+   [
+    "tmp_1287",
+    33
+   ],
+   [
+    "value_362",
+    33
+   ],
+   [
+    "buf_580",
+    32
+   ],
+   [
+    "len_977",
+    32
+   ],
+   [
+    "count_986",
+    30
+   ],
+   [
+    "n_189",
+    30
+   ],
+   [
+    "offset_123",
+    30
+   ],
+   [
+    "offset_589",
+    30
+   ],
+   [
+    "value_834",
+    30
+   ],
+   [
+    "idx_276",
+    29
+   ],
+   [
+    "node_645",
+    29
+   ],
+   [
+    "state_830",
+    29
+   ],
+   [
+    "i_807",
+    28
+   ],
+   [
+    "buf_1022",
+    27
+   ],
+   [
+    "buf_440",
+    27
+   ],
+   [
+    "next_181",
+    27
+   ],
+   [
+    "next_874",
+    27
+   ],
+   [
+    "ptr_1339",
+    27
+   ],
+   [
+    "ptr_1475",
+    27
+   ]
+  ]
+ },
+ "validation": {
+  "reparsed_operation_count_matches": true,
+  "scope_enter_exit_balanced": true,
+  "status": "valid"
+ },
+ "generated_utc": "2026-10-30T12:54:35Z"
+}

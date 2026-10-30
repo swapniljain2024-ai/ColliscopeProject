@@ -1,0 +1,161 @@
+{
+ "kind": "synthetic",
+ "description": "40% of operations are scope transitions (depth <= 12)",
+ "generator": "workloads/generators/synthetic.py::generate",
+ "config": {
+  "n_ops": 50000,
+  "n_identifiers": 2000,
+  "distribution": "uniform",
+  "zipf_s": 1.1,
+  "nested": true,
+  "max_depth": 12,
+  "p_scope": 0.4,
+  "lookup_ratio": 0.5,
+  "shadow_prob": 0.0,
+  "miss_rate": 0.05,
+  "seed": 16
+ },
+ "seed": 16,
+ "requested_mix": {
+  "lookup_ratio_among_non_scope_ops": 0.5,
+  "p_scope": 0.4
+ },
+ "limitations": [
+  "Identifiers and scope structure are random; they do not come from real programs.",
+  "The generated operation mix can differ from the requested mix (see profile.proportions): a lookup needs a visible name and a declaration needs a name not yet declared in the scope."
+ ],
+ "name": "scope_heavy",
+ "trace_path": "workloads/traces/scope_heavy.trace",
+ "sha256": "f7f7c377e616900d54ff34c802f73c86aa5fb851b5d294fde50d17b8d4272621",
+ "bytes": 746927,
+ "profile": {
+  "operations": 50004,
+  "counts": {
+   "DECLARE": 15041,
+   "LOOKUP": 15003,
+   "ENTER_SCOPE": 9980,
+   "EXIT_SCOPE": 9980
+  },
+  "proportions": {
+   "DECLARE": 0.300795936325094,
+   "LOOKUP": 0.3000359971202304,
+   "ENTER_SCOPE": 0.1995840332773378,
+   "EXIT_SCOPE": 0.1995840332773378
+  },
+  "distinct_identifiers": 1998,
+  "scopes_opened": 9980,
+  "max_depth": 12,
+  "peak_live_symbols": 628,
+  "shadowing_declarations": 2325,
+  "names_declared_in_multiple_scopes": 1992,
+  "max_scopes_for_one_name": 19,
+  "top_identifiers": [
+   [
+    "tmp_4",
+    113
+   ],
+   [
+    "ptr_28",
+    104
+   ],
+   [
+    "offset_91",
+    100
+   ],
+   [
+    "node_75",
+    93
+   ],
+   [
+    "value_26",
+    92
+   ],
+   [
+    "ctx_30",
+    90
+   ],
+   [
+    "i_79",
+    89
+   ],
+   [
+    "result_33",
+    89
+   ],
+   [
+    "tmp_65",
+    87
+   ],
+   [
+    "i_5",
+    86
+   ],
+   [
+    "data_37",
+    85
+   ],
+   [
+    "size_50",
+    84
+   ],
+   [
+    "i_18",
+    82
+   ],
+   [
+    "name_87",
+    81
+   ],
+   [
+    "node_45",
+    81
+   ],
+   [
+    "offset_59",
+    81
+   ],
+   [
+    "offset_94",
+    81
+   ],
+   [
+    "data_19",
+    79
+   ],
+   [
+    "data_53",
+    79
+   ],
+   [
+    "item_71",
+    78
+   ],
+   [
+    "name_89",
+    78
+   ],
+   [
+    "next_71",
+    77
+   ],
+   [
+    "state_14",
+    77
+   ],
+   [
+    "offset_4",
+    75
+   ],
+   [
+    "i_27",
+    74
+   ]
+  ]
+ },
+ "validation": {
+  "reparsed_operation_count_matches": true,
+  "scope_enter_exit_balanced": true,
+  "status": "valid"
+ },
+ "generated_utc": "2026-10-30T12:54:37Z"
+}

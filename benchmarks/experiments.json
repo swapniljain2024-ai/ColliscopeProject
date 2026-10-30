@@ -1,0 +1,36 @@
+{
+  "defaults": {"reps": 10, "warmup": 2, "slots_per_bucket": 4, "stash_cap": 8, "max_kicks": 32,
+               "bfs_depth": 4, "bfs_queue": 16, "hop": 32},
+  "experiments": [
+    {
+      "name": "A_architecture",
+      "question": "Experiment A: five table architectures on the same workloads",
+      "datasets": "all",
+      "algos": ["chaining", "cuckoo", "svc", "svc_bfs", "hopscotch"],
+      "hashes": ["scope"],
+      "load": 0.5,
+      "grow": 1,
+      "note": "Every table gets the same number of main slots (peak live symbols / 0.5) and the same scope-aware hash. A table that cannot place a key is rebuilt at double size; rebuilds are counted and their cost is inside the measured time."
+    },
+    {
+      "name": "A_high_load",
+      "question": "Experiment A, stress: fixed-size tables at a requested load factor of 0.9, no rebuilds",
+      "datasets": ["collision_stress", "nested_balanced", "shadow_heavy", "cjson_nested"],
+      "algos": ["chaining", "cuckoo", "svc", "svc_bfs", "hopscotch"],
+      "hashes": ["scope"],
+      "load": 0.9,
+      "grow": 0,
+      "note": "Failed insertions are expected here for some tables and are reported, not hidden. Timings of a table that dropped declarations are not comparable with tables that stored all of them."
+    },
+    {
+      "name": "B_hash_function",
+      "question": "Experiment B: standard FNV-1a versus scope-aware FNV-1a on one table implementation",
+      "datasets": "all",
+      "algos": ["chaining"],
+      "hashes": ["standard", "scope"],
+      "load": 0.5,
+      "grow": 1,
+      "note": "Only the hash calculation changes. Table (separate chaining), bucket count, workload, key equality and benchmark settings are identical."
+    }
+  ]
+}

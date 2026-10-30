@@ -1,0 +1,228 @@
+{
+ "kind": "real",
+ "description": "cJSON v1.7.18: declarations, identifier uses and block scopes",
+ "provenance": {
+  "repository": "https://github.com/DaveGamble/cJSON",
+  "version": "v1.7.18",
+  "commit": "acc76239bee01d8e9c858ae2cab296704e52d916",
+  "license": "MIT (workloads/sources/cJSON-v1.7.18/LICENSE)",
+  "source_files": {
+   "cJSON.c": "75c51de8fa40ac9d7a99319c6330719bd692eb81c0a869265f3d4c682533f9b9",
+   "cJSON.h": "0578cc29132912edbc88f83207a8fc76e5db3db0605497e909a9384ef3cc474b",
+   "cJSON_Utils.c": "c405ae37f92d738796badefd9692d081a3564d3d7cc5a856278bf471067267c6",
+   "cJSON_Utils.h": "1050a7cce8ffe352c509e0c1faad505b9b8a09cac3a1c45c544447868e05f3b5"
+  },
+  "translation_units": [
+   "cJSON.c",
+   "cJSON_Utils.c"
+  ],
+  "parser": "pycparser 3.00",
+  "extractor": "workloads/generators/c_extract.py::extract_from_ast",
+  "preprocessing": {
+   "command": "gcc -E -undef -nostdinc -I<pycparser_fake_libc> -I<source dir> -D__attribute__(x)= -D__extension__= -D__inline=inline <unit>",
+   "preprocessor": "gcc (MinGW.org GCC-6.3.0-1) 6.3.0",
+   "notes": [
+    "System headers are replaced by pycparser's fake libc headers, so no real libc declarations are parsed.",
+    "-undef removes predefined macros, so platform-specific branches (for example Windows export macros) are not taken.",
+    "Only top-level declarations whose source location is in the cJSON files are kept; declarations that come from the fake headers are dropped.",
+    "cJSON.h is included by both translation units, so its declarations appear once per unit."
+   ]
+  },
+  "extraction_counts": {
+   "functions": 150,
+   "variables": 198,
+   "parameters": 288,
+   "typedefs": 10,
+   "enum_constants": 7,
+   "prototypes": 176,
+   "struct_members_skipped": 37,
+   "labels_skipped": 76,
+   "top_level_skipped_other_files": 384
+  },
+  "per_translation_unit": {
+   "cJSON.c": {
+    "operations": 3335,
+    "functions": 112,
+    "variables": 129,
+    "parameters": 199,
+    "typedefs": 7,
+    "enum_constants": 0,
+    "prototypes": 84,
+    "struct_members_skipped": 27,
+    "labels_skipped": 52,
+    "top_level_skipped_other_files": 192
+   },
+   "cJSON_Utils.c": {
+    "operations": 1822,
+    "functions": 38,
+    "variables": 69,
+    "parameters": 89,
+    "typedefs": 3,
+    "enum_constants": 7,
+    "prototypes": 92,
+    "struct_members_skipped": 10,
+    "labels_skipped": 24,
+    "top_level_skipped_other_files": 192
+   }
+  },
+  "supported": [
+   "Variable, array and pointer declarations, with initialisers",
+   "Function definitions and their parameters; function prototypes (name only)",
+   "typedef names and enumeration constants (as declarations)",
+   "Nested blocks, if/else, while, do-while, for (C99 for-scope), switch, return",
+   "Identifier uses in expressions, calls, array subscripts and assignments"
+  ],
+  "unsupported": [
+   "Preprocessor directives in pasted code (#include, #define ...) are removed, with a warning; macros are not expanded",
+   "Struct/union tags and member names are not entered in the table (C keeps them in separate name spaces)",
+   "A use of a typedef name as a type is not counted as a lookup",
+   "Parameter names in prototypes without a body are not declared",
+   "Labels and goto targets are ignored",
+   "GNU or MSVC extensions (__attribute__, __asm__, __declspec ...) are parse errors unless preprocessed away",
+   "Code that uses a type name pycparser has not seen a typedef for is a parse error"
+  ]
+ },
+ "transformations": [
+  "none"
+ ],
+ "limitations": [
+  "The trace is a static walk of the AST in source order. It is not a recording of a compiler's symbol-table calls and not a runtime trace.",
+  "LOOKUP operations are identifier uses in expressions only; uses of typedef names as types and of struct members are not included.",
+  "Macro bodies are expanded by the preprocessor before parsing, so identifiers appear where the macros are used.",
+  "The two translation units are concatenated into one trace with one global scope."
+ ],
+ "name": "cjson_nested",
+ "trace_path": "workloads/traces/cjson_nested.trace",
+ "sha256": "bd351ace95c975a0868fc4a5410c20320358f4ce6adee03f64cb3171a43d76ca",
+ "bytes": 105117,
+ "profile": {
+  "operations": 5157,
+  "counts": {
+   "DECLARE": 829,
+   "LOOKUP": 2862,
+   "ENTER_SCOPE": 733,
+   "EXIT_SCOPE": 733
+  },
+  "proportions": {
+   "DECLARE": 0.16075237541206128,
+   "LOOKUP": 0.5549738219895288,
+   "ENTER_SCOPE": 0.14213690129920498,
+   "EXIT_SCOPE": 0.14213690129920498
+  },
+  "distinct_identifiers": 328,
+  "scopes_opened": 733,
+  "max_depth": 7,
+  "peak_live_symbols": 172,
+  "shadowing_declarations": 0,
+  "names_declared_in_multiple_scopes": 72,
+  "max_scopes_for_one_name": 54,
+  "top_identifiers": [
+   [
+    "item",
+    249
+   ],
+   [
+    "input_buffer",
+    165
+   ],
+   [
+    "object",
+    114
+   ],
+   [
+    "a",
+    80
+   ],
+   [
+    "buffer",
+    80
+   ],
+   [
+    "output_pointer",
+    71
+   ],
+   [
+    "i",
+    65
+   ],
+   [
+    "case_sensitive",
+    64
+   ],
+   [
+    "p",
+    64
+   ],
+   [
+    "output_buffer",
+    62
+   ],
+   [
+    "string",
+    62
+   ],
+   [
+    "global_hooks",
+    58
+   ],
+   [
+    "array",
+    53
+   ],
+   [
+    "value",
+    46
+   ],
+   [
+    "output",
+    44
+   ],
+   [
+    "current_item",
+    42
+   ],
+   [
+    "b",
+    41
+   ],
+   [
+    "input",
+    41
+   ],
+   [
+    "newitem",
+    41
+   ],
+   [
+    "length",
+    40
+   ],
+   [
+    "pointer",
+    35
+   ],
+   [
+    "to_child",
+    35
+   ],
+   [
+    "cJSON_Delete",
+    34
+   ],
+   [
+    "child",
+    34
+   ],
+   [
+    "name",
+    34
+   ]
+  ]
+ },
+ "validation": {
+  "reparsed_operation_count_matches": true,
+  "scope_enter_exit_balanced": true,
+  "status": "valid"
+ },
+ "generated_utc": "2026-10-11T09:32:41Z"
+}
